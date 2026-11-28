@@ -1,140 +1,4 @@
 {
-  "147641": {
-    "published_at": "2026-11-21T15:59:37Z",
-    "updated_at": "2026-11-21T15:59:37Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "The Canucks have placed Brendan Gallagher (lower-body) on IR."
-  },
-  "147644": {
-    "published_at": "2026-11-21T16:08:42Z",
-    "updated_at": "2026-11-21T16:08:42Z",
-    "status": "Out",
-    "timeline": "2-3 months",
-    "surgery": false,
-    "headline": "Bjorkstrand (upper-body) will miss 2-to-3 months."
-  },
-  "147645": {
-    "published_at": "2026-11-21T16:08:53Z",
-    "updated_at": "2026-11-21T16:08:53Z",
-    "status": "Out",
-    "timeline": "2-3 months",
-    "surgery": false,
-    "headline": "\u0160mits (upper-body) will miss 2-to-3 months."
-  },
-  "147646": {
-    "published_at": "2026-11-21T16:10:13Z",
-    "updated_at": "2026-11-21T16:10:13Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bolduc (upper-body) will return to the Canadiens lineup on Saturday."
-  },
-  "147652": {
-    "published_at": "2026-11-21T16:13:53Z",
-    "updated_at": "2026-11-21T16:13:53Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cousins (upper-body) will be back in the Senators lineup on Saturday."
-  },
-  "147661": {
-    "published_at": "2026-11-21T16:42:39Z",
-    "updated_at": "2026-11-21T16:42:39Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Salomonsson (personal) will be a game-time decision on Saturday."
-  },
-  "147664": {
-    "published_at": "2026-11-21T17:02:30Z",
-    "updated_at": "2026-11-21T17:02:30Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pulock (upper-body) will not play Saturday in Detroit."
-  },
-  "147671": {
-    "published_at": "2026-11-21T17:55:28Z",
-    "updated_at": "2026-11-21T17:55:28Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (upper-body) will not play on Saturday."
-  },
-  "147673": {
-    "published_at": "2026-11-21T18:05:55Z",
-    "updated_at": "2026-11-21T18:05:55Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Panarin (personal) skated on Saturday but is not expected to play in Ottawa."
-  },
-  "147674": {
-    "published_at": "2026-11-21T18:06:17Z",
-    "updated_at": "2026-11-21T18:06:17Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Moore (undisclosed) skated on Saturday but is not expected to play in Ottawa."
-  },
-  "147675": {
-    "published_at": "2026-11-21T18:37:12Z",
-    "updated_at": "2026-11-21T18:37:12Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hughes (upper-body) will miss the final two games of the Wild's road-trip."
-  },
-  "147678": {
-    "published_at": "2026-11-21T18:38:32Z",
-    "updated_at": "2026-11-21T18:38:32Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "The Ducks have placed Beckett Sennecke (upper-body) on IR."
-  },
-  "147680": {
-    "published_at": "2026-11-21T18:39:21Z",
-    "updated_at": "2026-11-21T18:39:21Z",
-    "status": "Out indefinitely",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Geekie is out indefinitely with an upper-body injury."
-  },
-  "147695": {
-    "published_at": "2026-11-21T19:17:16Z",
-    "updated_at": "2026-11-21T19:17:16Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Trenin (personal) will be back in the Wild lineup on Saturday."
-  },
-  "147699": {
-    "published_at": "2026-11-21T20:43:18Z",
-    "updated_at": "2026-11-21T20:43:18Z",
-    "status": "Out",
-    "timeline": "12 weeks",
-    "surgery": false,
-    "headline": "MacKinnon (lower-body) is expected to be out for 12 weeks."
-  },
-  "147703": {
-    "published_at": "2026-11-21T20:48:31Z",
-    "updated_at": "2026-11-21T20:48:31Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "The Kraken have activated Curtis Douglas (upper-body) from IR."
-  },
-  "147706": {
-    "published_at": "2026-11-21T21:14:53Z",
-    "updated_at": "2026-11-21T21:14:53Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "O'Reilly (undisclosed) will be a game-time decision Saturday vs. the Penguins."
-  },
   "147709": {
     "published_at": "2026-11-21T22:37:14Z",
     "updated_at": "2026-11-21T22:37:14Z",
@@ -1039,6 +903,14 @@
     "surgery": false,
     "headline": "Hedman (undisclosed) left Friday's game vs. Ottawa and is not expected to return."
   },
+  "148106": {
+    "published_at": "2026-11-27T22:01:26Z",
+    "updated_at": "2026-11-28T17:44:36Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Greenway (upper-body) vs. New York on Friday."
+  },
   "148108": {
     "published_at": "2026-11-27T22:07:46Z",
     "updated_at": "2026-11-27T22:15:39Z",
@@ -1054,5 +926,77 @@
     "timeline": "",
     "surgery": false,
     "headline": "Stone (undisclosed) left Friday's game vs. San Jose and is being evaluated."
+  },
+  "148119": {
+    "published_at": "2026-11-28T03:15:06Z",
+    "updated_at": "2026-11-28T03:15:06Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Grubauer (upper-body) left Friday\u2019s game vs. Edmonton and will not return."
+  },
+  "148156": {
+    "published_at": "2026-11-28T17:28:13Z",
+    "updated_at": "2026-11-28T17:28:13Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Roslovic (undisclosed) will be a game-time decision in Pittsburgh on Saturday."
+  },
+  "148157": {
+    "published_at": "2026-11-28T17:41:34Z",
+    "updated_at": "2026-11-28T17:41:34Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bertuzzi (illness) is questionable to return vs. Minnesota on Sunday."
+  },
+  "148158": {
+    "published_at": "2026-11-28T17:43:32Z",
+    "updated_at": "2026-11-28T17:44:11Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Greenway (upper-body) is unsure if he'll be able to return vs. Minnesota on Sunday."
+  },
+  "148160": {
+    "published_at": "2026-11-28T18:12:45Z",
+    "updated_at": "2026-11-28T18:12:45Z",
+    "status": "LTIR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Poehling (MCL Sprain) has been activated from LTIR."
+  },
+  "148162": {
+    "published_at": "2026-11-28T18:47:55Z",
+    "updated_at": "2026-11-28T18:47:55Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Benson (upper body) skated on Saturday and may travel on the upcoming road trip."
+  },
+  "148165": {
+    "published_at": "2026-11-28T20:31:03Z",
+    "updated_at": "2026-11-28T20:31:03Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Stone (undisclosed) is being evaluated and will not play on Saturday."
+  },
+  "148169": {
+    "published_at": "2026-11-28T20:36:37Z",
+    "updated_at": "2026-11-28T20:36:37Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Demidov (lower body) will not play on Saturday."
+  },
+  "148170": {
+    "published_at": "2026-11-28T21:10:39Z",
+    "updated_at": "2026-11-28T21:10:39Z",
+    "status": "Out",
+    "timeline": "1-3 weeks",
+    "surgery": false,
+    "headline": "Hathaway (lower body) will be out for 1-3 weeks."
   }
 }
