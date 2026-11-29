@@ -1,76 +1,4 @@
 {
-  "147721": {
-    "published_at": "2026-11-22T12:50:13Z",
-    "updated_at": "2026-11-22T12:50:13Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlsson (upper-body) left Saturday\u2019s game vs. Utah and did not return."
-  },
-  "147722": {
-    "published_at": "2026-11-22T12:51:32Z",
-    "updated_at": "2026-11-22T12:51:32Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Gustafsson (upper-body) left Saturday\u2019s game vs. Ottawa and did not return."
-  },
-  "147724": {
-    "published_at": "2026-11-22T14:12:48Z",
-    "updated_at": "2026-11-22T14:12:48Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hyman left Saturday's game with a migraine and is questionable to play Sunday."
-  },
-  "147725": {
-    "published_at": "2026-11-22T14:13:25Z",
-    "updated_at": "2026-11-22T14:13:25Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pospisil left Saturday's game with an upper-body injury and did not return."
-  },
-  "147726": {
-    "published_at": "2026-11-22T14:13:58Z",
-    "updated_at": "2026-11-22T14:13:58Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Frondell left Saturday's game with an undisclosed injury and is questionable to play Sunday."
-  },
-  "147727": {
-    "published_at": "2026-11-22T14:14:55Z",
-    "updated_at": "2026-11-22T14:14:55Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ehlers suffered a lower-body injury on Saturday and will not play on Sunday."
-  },
-  "147731": {
-    "published_at": "2026-11-22T15:18:46Z",
-    "updated_at": "2026-11-22T15:18:46Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": true,
-    "headline": "The Blackhawks have placed Connor Bedard (shoulder surgery) on IR."
-  },
-  "147736": {
-    "published_at": "2026-11-22T17:21:26Z",
-    "updated_at": "2026-11-22T17:21:26Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Durzi (lower-body) will be back in the Rangers lineup on Sunday."
-  },
-  "147738": {
-    "published_at": "2026-11-22T17:32:14Z",
-    "updated_at": "2026-11-22T17:32:14Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Roslovic missed Sunday's practice and is considered day-to-day with an upper-body injury."
-  },
   "147743": {
     "published_at": "2026-11-22T19:38:45Z",
     "updated_at": "2026-11-22T19:38:45Z",
@@ -1102,6 +1030,118 @@
     "timeline": "",
     "surgery": false,
     "headline": "Dorofeyev (lower body) will remain out of the lineup on Saturday."
+  },
+  "148190": {
+    "published_at": "2026-11-28T23:50:26Z",
+    "updated_at": "2026-11-28T23:50:26Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Michkov (illness) is out vs. New York on Saturday."
+  },
+  "148194": {
+    "published_at": "2026-11-28T23:53:24Z",
+    "updated_at": "2026-11-29T01:46:03Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Necas (lower-body) will not play on Saturday and is considered day-to-day."
+  },
+  "148204": {
+    "published_at": "2026-11-28T23:59:44Z",
+    "updated_at": "2026-11-28T23:59:44Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Morrissey (undisclosed) is a late scratch vs. New Jersey on Saturday."
+  },
+  "148205": {
+    "published_at": "2026-11-29T00:03:04Z",
+    "updated_at": "2026-11-29T00:03:04Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Tippett (lower-body) will be out vs. New York on Saturday."
+  },
+  "148206": {
+    "published_at": "2026-11-29T00:06:03Z",
+    "updated_at": "2026-11-29T00:06:03Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Blackwood (lower-body) is out vs. San Jose on Saturday."
+  },
+  "148214": {
+    "published_at": "2026-11-29T01:13:36Z",
+    "updated_at": "2026-11-29T01:13:36Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kucherov (undisclosed) left Saturday's game vs. Florida and is unlikely to return."
+  },
+  "148215": {
+    "published_at": "2026-11-29T01:33:36Z",
+    "updated_at": "2026-11-29T01:33:36Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chychrun (upper-body) will not return vs. St. Louis on Saturday."
+  },
+  "148217": {
+    "published_at": "2026-11-29T01:37:06Z",
+    "updated_at": "2026-11-29T01:37:06Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hallander (lower-body) has been placed on IR."
+  },
+  "148219": {
+    "published_at": "2026-11-29T01:41:43Z",
+    "updated_at": "2026-11-29T01:41:43Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Duclair (lower-body) left Saturday's game vs. Philadelphia and will not return."
+  },
+  "148221": {
+    "published_at": "2026-11-29T01:43:25Z",
+    "updated_at": "2026-11-29T01:43:25Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Poehling (MCL sprain) will return to the lineup in Los Angeles on Saturday."
+  },
+  "148223": {
+    "published_at": "2026-11-29T02:29:51Z",
+    "updated_at": "2026-11-29T02:45:09Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dach (undisclosed) will be out vs. Seattle on Saturday."
+  },
+  "148224": {
+    "published_at": "2026-11-29T02:33:58Z",
+    "updated_at": "2026-11-29T02:33:58Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Sergachev (lower-body) is questionable to return vs. Dallas on Saturday."
+  },
+  "148228": {
+    "published_at": "2026-11-29T03:57:10Z",
+    "updated_at": "2026-11-29T03:57:10Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hintz (upper-body) left Saturday's game vs. Utah and will not return."
+  },
+  "148229": {
+    "published_at": "2026-11-29T05:44:22Z",
+    "updated_at": "2026-11-29T05:44:22Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Catton (lower-body) left Saturday\u2019s game vs. Edmonton and will not return."
   },
   "148230": {
     "published_at": "2026-11-29T05:50:40Z",
