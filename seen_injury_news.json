@@ -1,108 +1,4 @@
 {
-  "147803": {
-    "published_at": "2026-11-23T17:49:06Z",
-    "updated_at": "2026-11-23T18:29:04Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marino (upper-body) is day-to-day and unsure if he will play on the current road trip."
-  },
-  "147804": {
-    "published_at": "2026-11-23T17:49:47Z",
-    "updated_at": "2026-11-23T22:46:21Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Guenther (upper-body) is likely out vs. Winnipeg on Monday and is still considered day-to-day."
-  },
-  "147806": {
-    "published_at": "2026-11-23T17:58:44Z",
-    "updated_at": "2026-11-23T18:43:33Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Keller (illness) is expected to return in Winnipeg on Monday."
-  },
-  "147807": {
-    "published_at": "2026-11-23T18:00:37Z",
-    "updated_at": "2026-11-23T18:45:06Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Roslovic (upper-body) is a game-time decision vs. the Islanders on Monday."
-  },
-  "147809": {
-    "published_at": "2026-11-23T18:15:29Z",
-    "updated_at": "2026-11-23T18:46:37Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Moore (undisclosed) is a game-time decision in Montreal on Monday."
-  },
-  "147810": {
-    "published_at": "2026-11-23T18:16:11Z",
-    "updated_at": "2026-11-23T18:47:28Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Gustafsson (upper-body) is a game-time decision in Montreal on Monday."
-  },
-  "147811": {
-    "published_at": "2026-11-23T18:17:16Z",
-    "updated_at": "2026-11-23T18:48:32Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Edmundson (undisclosed) will be a game-time decision in Montreal on Monday."
-  },
-  "147816": {
-    "published_at": "2026-11-23T19:44:29Z",
-    "updated_at": "2026-11-23T20:01:42Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hughes (upper-body) has been placed on IR."
-  },
-  "147817": {
-    "published_at": "2026-11-23T19:45:14Z",
-    "updated_at": "2026-11-23T20:03:03Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Trouba (lower-body) is out vs. Minnesota on Monday and will miss the remainder of the week."
-  },
-  "147819": {
-    "published_at": "2026-11-23T21:14:38Z",
-    "updated_at": "2026-11-23T21:31:26Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlsson (upper-body) will be a game-time decision in Seattle on Monday."
-  },
-  "147820": {
-    "published_at": "2026-11-23T22:03:55Z",
-    "updated_at": "2026-11-23T22:05:50Z",
-    "status": "IR",
-    "timeline": "2-4 weeks",
-    "surgery": false,
-    "headline": "Gustafsson (hand) has been placed on IR and will be out for the 2-4 weeks."
-  },
-  "147821": {
-    "published_at": "2026-11-23T22:16:46Z",
-    "updated_at": "2026-11-23T22:16:46Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Duda (lower-body) has been placed on IR."
-  },
-  "147822": {
-    "published_at": "2026-11-23T22:17:20Z",
-    "updated_at": "2026-11-23T22:46:50Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Guenther (upper-body) has been activated from IR."
-  },
   "147825": {
     "published_at": "2026-11-24T00:07:15Z",
     "updated_at": "2026-11-24T00:07:15Z",
@@ -1182,5 +1078,125 @@
     "timeline": "",
     "surgery": false,
     "headline": "Hagens (back) will return to the lineup on Sunday."
+  },
+  "148249": {
+    "published_at": "2026-11-29T23:20:58Z",
+    "updated_at": "2026-11-29T23:20:58Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Lindholm (lower-body) left Sunday\u2019s game vs. Vancouver and will not return."
+  },
+  "148250": {
+    "published_at": "2026-11-30T00:06:56Z",
+    "updated_at": "2026-11-30T00:06:56Z",
+    "status": "Out",
+    "timeline": "4-6 weeks",
+    "surgery": false,
+    "headline": "Duclair will be out for the next 4-6 weeks with a lower-body injury."
+  },
+  "148252": {
+    "published_at": "2026-11-30T02:38:08Z",
+    "updated_at": "2026-11-30T02:38:08Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pettersson (D) left Sunday's game vs. Boston with an undisclosed injury and will not return."
+  },
+  "148293": {
+    "published_at": "2026-11-30T18:03:30Z",
+    "updated_at": "2026-11-30T18:21:12Z",
+    "status": "Out indefinitely",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hyman (migraine) is out indefinitely."
+  },
+  "148294": {
+    "published_at": "2026-11-30T18:22:58Z",
+    "updated_at": "2026-11-30T19:47:07Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Sergachev (lower-body) is considered week-to-week."
+  },
+  "148295": {
+    "published_at": "2026-11-30T18:23:43Z",
+    "updated_at": "2026-11-30T19:48:35Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cooley (undisclosed) is expected to be out vs. Montreal on Monday and is considered day-to-day."
+  },
+  "148296": {
+    "published_at": "2026-11-30T18:28:59Z",
+    "updated_at": "2026-11-30T19:53:20Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hryckowian (maintenance) missed practice on Monday."
+  },
+  "148297": {
+    "published_at": "2026-11-30T18:29:49Z",
+    "updated_at": "2026-11-30T19:54:40Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hintz (upper-body) missed practice on Monday but will travel on Dallas' upcoming road trip."
+  },
+  "148298": {
+    "published_at": "2026-11-30T18:34:13Z",
+    "updated_at": "2026-11-30T19:56:26Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Brossoit (illness) missed practice on Monday."
+  },
+  "148299": {
+    "published_at": "2026-11-30T18:44:59Z",
+    "updated_at": "2026-11-30T19:58:09Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Trouba (lower-body) will be a game-time decision in New Jersey on Tuesday."
+  },
+  "148300": {
+    "published_at": "2026-11-30T19:08:01Z",
+    "updated_at": "2026-11-30T20:01:01Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Demidov (lower body) will return to the lineup on Monday."
+  },
+  "148301": {
+    "published_at": "2026-11-30T19:08:25Z",
+    "updated_at": "2026-11-30T20:02:05Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bolduc (undisclosed) will not play on Monday."
+  },
+  "148304": {
+    "published_at": "2026-11-30T19:10:07Z",
+    "updated_at": "2026-11-30T20:33:43Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Catton (lower body) has been placed on IR."
+  },
+  "148305": {
+    "published_at": "2026-11-30T19:10:26Z",
+    "updated_at": "2026-11-30T20:39:43Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McMann (upper body) has been placed on IR."
+  },
+  "148307": {
+    "published_at": "2026-11-30T20:24:52Z",
+    "updated_at": "2026-11-30T20:41:03Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Stone is day-to-day with an upper-body injury."
   }
 }
