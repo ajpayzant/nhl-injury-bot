@@ -1,60 +1,4 @@
 {
-  "147825": {
-    "published_at": "2026-11-24T00:07:15Z",
-    "updated_at": "2026-11-24T00:07:15Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Roslovic (undisclosed) will not play on Monday."
-  },
-  "147827": {
-    "published_at": "2026-11-24T00:20:14Z",
-    "updated_at": "2026-11-24T00:20:27Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Guenther will be back in the Mammoth lineup on Monday."
-  },
-  "147831": {
-    "published_at": "2026-11-24T02:11:26Z",
-    "updated_at": "2026-11-24T02:11:26Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlsson (upper-body) is out vs. Seattle on Monday."
-  },
-  "147832": {
-    "published_at": "2026-11-24T02:12:35Z",
-    "updated_at": "2026-11-24T02:12:35Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Olivier (upper-body) left Monday's game vs. New Jersey and will not return."
-  },
-  "147836": {
-    "published_at": "2026-11-24T02:41:48Z",
-    "updated_at": "2026-11-24T02:41:48Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Palmieri (lower-body) left Monday's game vs. Toronto and will not return."
-  },
-  "147837": {
-    "published_at": "2026-11-24T02:42:22Z",
-    "updated_at": "2026-11-24T16:03:37Z",
-    "status": "Out",
-    "timeline": "4 months",
-    "surgery": true,
-    "headline": "Bedard (shoulder) underwent successful surgery and is expected to miss the next four months."
-  },
-  "147838": {
-    "published_at": "2026-11-24T02:52:26Z",
-    "updated_at": "2026-11-24T16:06:23Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Frost (undisclosed) left Monday's game vs. Ottawa and will not return."
-  },
   "147857": {
     "published_at": "2026-11-24T17:02:06Z",
     "updated_at": "2026-11-24T17:52:01Z",
@@ -1102,6 +1046,30 @@
     "timeline": "",
     "surgery": false,
     "headline": "Pettersson (D) left Sunday's game vs. Boston with an undisclosed injury and will not return."
+  },
+  "148281": {
+    "published_at": "2026-11-30T17:24:46Z",
+    "updated_at": "2026-11-30T17:38:00Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Tippett (lower-body) will be a game-time decision vs. Toronto on Monday."
+  },
+  "148283": {
+    "published_at": "2026-11-30T17:27:42Z",
+    "updated_at": "2026-11-30T17:38:55Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Duda (lower-body) returned to practice in a full contact jersey on Monday."
+  },
+  "148287": {
+    "published_at": "2026-11-30T17:31:01Z",
+    "updated_at": "2026-11-30T17:44:40Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Schmidt (upper-body) returned to practice in a full contact jersey on Monday."
   },
   "148293": {
     "published_at": "2026-11-30T18:03:30Z",
