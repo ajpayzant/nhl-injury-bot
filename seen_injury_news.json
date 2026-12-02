@@ -1,164 +1,4 @@
 {
-  "147857": {
-    "published_at": "2026-11-24T17:02:06Z",
-    "updated_at": "2026-11-24T17:52:01Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stanley (maintenance) missed practice on Tuesday."
-  },
-  "147858": {
-    "published_at": "2026-11-24T17:19:49Z",
-    "updated_at": "2026-11-24T17:52:49Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Girgensons (upper-body) returned to practice on Tuesday."
-  },
-  "147859": {
-    "published_at": "2026-11-24T17:20:56Z",
-    "updated_at": "2026-11-24T17:53:37Z",
-    "status": "Out",
-    "timeline": "1-2 weeks",
-    "surgery": false,
-    "headline": "Pulock (upper-body) is expected to miss the next 1-2 weeks."
-  },
-  "147860": {
-    "published_at": "2026-11-24T17:22:48Z",
-    "updated_at": "2026-11-24T17:54:39Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kozak (undisclosed) missed practice on Tuesday and is considered day-to-day."
-  },
-  "147862": {
-    "published_at": "2026-11-24T17:33:45Z",
-    "updated_at": "2026-11-24T18:17:03Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Demidov (lower-body) has a chance to join the team on their upcoming road trip."
-  },
-  "147863": {
-    "published_at": "2026-11-24T17:36:34Z",
-    "updated_at": "2026-11-24T18:18:23Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Brindley (concussion) returned to practice in a non-contact jersey on Tuesday."
-  },
-  "147864": {
-    "published_at": "2026-11-24T17:44:16Z",
-    "updated_at": "2026-11-24T18:20:13Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Malkin (upper-body) was a full participant in practice on Tuesday."
-  },
-  "147865": {
-    "published_at": "2026-11-24T17:46:32Z",
-    "updated_at": "2026-11-24T18:21:55Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cernak (illness) missed practice on Tuesday."
-  },
-  "147866": {
-    "published_at": "2026-11-24T17:46:53Z",
-    "updated_at": "2026-11-24T18:23:05Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hedman (illness) missed practice on Tuesday."
-  },
-  "147867": {
-    "published_at": "2026-11-24T17:50:37Z",
-    "updated_at": "2026-11-24T18:24:31Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ehlers (lower-body) will remain out on Wednesday vs. Tampa Bay."
-  },
-  "147868": {
-    "published_at": "2026-11-24T18:13:15Z",
-    "updated_at": "2026-11-24T18:25:51Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Myers (upper-body) is a possibility to return vs. Nashville on Wednesday."
-  },
-  "147869": {
-    "published_at": "2026-11-24T18:14:04Z",
-    "updated_at": "2026-11-24T18:26:27Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Back (broken finger) is a possibility to return vs. Nashville on Wednesday."
-  },
-  "147870": {
-    "published_at": "2026-11-24T18:15:45Z",
-    "updated_at": "2026-11-24T18:28:11Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Makar (lower-body) returned to practice in a full contact jersey on Tuesday."
-  },
-  "147871": {
-    "published_at": "2026-11-24T18:18:44Z",
-    "updated_at": "2026-11-24T18:30:25Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Snuggerud (undisclosed) missed practice on Tuesday and is questionable vs. New York on Wednesday."
-  },
-  "147872": {
-    "published_at": "2026-11-24T18:19:26Z",
-    "updated_at": "2026-11-24T18:32:42Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlo (undisclosed) missed practice on Tuesday and is questionable vs. New York on Wednesday."
-  },
-  "147873": {
-    "published_at": "2026-11-24T18:20:10Z",
-    "updated_at": "2026-11-24T18:34:06Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buchnevich (undisclosed) missed practice on Tuesday and is questionable vs. New York on Wednesday."
-  },
-  "147879": {
-    "published_at": "2026-11-24T19:51:10Z",
-    "updated_at": "2026-11-24T19:56:01Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Palmieri (lower-body) has been placed on IR."
-  },
-  "147880": {
-    "published_at": "2026-11-24T20:38:16Z",
-    "updated_at": "2026-11-24T21:20:35Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Makar (lower-body) has potential to return vs. Montreal on Wednesday."
-  },
-  "147882": {
-    "published_at": "2026-11-24T21:16:01Z",
-    "updated_at": "2026-11-24T21:23:11Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Frondell (undisclosed) returned to practice on Tuesday."
-  },
-  "147884": {
-    "published_at": "2026-11-24T22:20:48Z",
-    "updated_at": "2026-11-24T22:28:47Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Olivier (upper-body) has been placed on IR."
-  },
   "147894": {
     "published_at": "2026-11-25T15:31:38Z",
     "updated_at": "2026-11-25T15:49:34Z",
@@ -1166,5 +1006,181 @@
     "timeline": "",
     "surgery": false,
     "headline": "Stone is day-to-day with an upper-body injury."
+  },
+  "148311": {
+    "published_at": "2026-11-30T23:41:09Z",
+    "updated_at": "2026-12-01T17:16:05Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Stankoven (lower-body) will not play on Monday."
+  },
+  "148313": {
+    "published_at": "2026-11-30T23:43:09Z",
+    "updated_at": "2026-11-30T23:43:09Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Rakell (lower-body) will be back in the Penguins lineup on Monday."
+  },
+  "148316": {
+    "published_at": "2026-12-01T00:02:12Z",
+    "updated_at": "2026-12-01T00:02:12Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "The Mammoth have placed Mikhail Sergachev (lower-body) on IR."
+  },
+  "148317": {
+    "published_at": "2026-12-01T00:02:55Z",
+    "updated_at": "2026-12-01T00:02:55Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "The Mammoth have activated Artem Duda (lower-body) from IR."
+  },
+  "148320": {
+    "published_at": "2026-12-01T00:13:59Z",
+    "updated_at": "2026-12-01T00:13:59Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bertuzzi (illness) will not play Monday in Winnipeg."
+  },
+  "148325": {
+    "published_at": "2026-12-01T15:23:47Z",
+    "updated_at": "2026-12-01T15:50:10Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Necas (lower-body) is not travelling with the team on their current road trip."
+  },
+  "148330": {
+    "published_at": "2026-12-01T15:58:06Z",
+    "updated_at": "2026-12-01T16:07:31Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cirelli (undisclosed) left practice early on Tuesday and is questionable for Wednesday vs. Montreal."
+  },
+  "148331": {
+    "published_at": "2026-12-01T15:59:09Z",
+    "updated_at": "2026-12-01T16:08:54Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kucherov (undisclosed) will likely miss Wednesday's game vs. Montreal."
+  },
+  "148332": {
+    "published_at": "2026-12-01T15:59:42Z",
+    "updated_at": "2026-12-01T16:10:13Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hagel (lower-body) will likely remain out for Wednesday's game vs. Montreal."
+  },
+  "148333": {
+    "published_at": "2026-12-01T16:00:11Z",
+    "updated_at": "2026-12-01T16:17:21Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hedman (undisclosed) will likely remain out on Wednesday vs. Montreal."
+  },
+  "148335": {
+    "published_at": "2026-12-01T16:01:24Z",
+    "updated_at": "2026-12-01T16:25:52Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cernak (illness) is unlikely to play on Wednesday vs. Montreal."
+  },
+  "148338": {
+    "published_at": "2026-12-01T16:15:37Z",
+    "updated_at": "2026-12-01T16:39:10Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Appleton (undisclosed) will be out vs. Calgary on Tuesday."
+  },
+  "148340": {
+    "published_at": "2026-12-01T16:22:13Z",
+    "updated_at": "2026-12-01T16:46:10Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Elias (D) Pettersson is a game-time decision in Washington with an undisclosed injury on Tuesday."
+  },
+  "148341": {
+    "published_at": "2026-12-01T16:33:31Z",
+    "updated_at": "2026-12-01T16:48:00Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Huberdeau (undisclosed) is considered week-to-week with a new injury."
+  },
+  "148345": {
+    "published_at": "2026-12-01T17:02:22Z",
+    "updated_at": "2026-12-01T18:18:36Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Snuggerud (upper-body) returned to practice on Tuesday and will be a game-time decision vs. Pittsburgh on Wednesday."
+  },
+  "148346": {
+    "published_at": "2026-12-01T17:02:50Z",
+    "updated_at": "2026-12-01T18:18:20Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Carlo (lower-body) returned to practice on Tuesday and will be a game-time decision vs. Pittsburgh on Wednesday."
+  },
+  "148351": {
+    "published_at": "2026-12-01T17:41:30Z",
+    "updated_at": "2026-12-01T17:52:59Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Benson (upper-body) will remain out on Tuesday but is an option to return on Thursday vs. Calgary."
+  },
+  "148353": {
+    "published_at": "2026-12-01T18:06:50Z",
+    "updated_at": "2026-12-01T18:25:14Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Greer (upper-body) returned to practice in a non-contact jersey on Tuesday."
+  },
+  "148356": {
+    "published_at": "2026-12-01T18:48:24Z",
+    "updated_at": "2026-12-01T18:51:00Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McQueen (illness) is out vs. Minnesota on Tuesday."
+  },
+  "148362": {
+    "published_at": "2026-12-01T19:29:25Z",
+    "updated_at": "2026-12-01T20:30:56Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hintz (upper-body) will play in Seattle on Tuesday."
+  },
+  "148366": {
+    "published_at": "2026-12-01T19:36:46Z",
+    "updated_at": "2026-12-01T20:49:20Z",
+    "status": "Out",
+    "timeline": "re-evaluated in 4 months",
+    "surgery": true,
+    "headline": "Lindholm underwent successful wrist surgery and will be re-evaluated in four months."
+  },
+  "148370": {
+    "published_at": "2026-12-01T19:57:32Z",
+    "updated_at": "2026-12-01T20:56:47Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hughes (upper-body) is close to returning but will remain out on Tuesday in Anaheim."
   }
 }
