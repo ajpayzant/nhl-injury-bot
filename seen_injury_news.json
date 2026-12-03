@@ -1,260 +1,4 @@
 {
-  "147894": {
-    "published_at": "2026-11-25T15:31:38Z",
-    "updated_at": "2026-11-25T15:49:34Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hagens (back) is a full participant in Wednesday\u2019s morning skate."
-  },
-  "147895": {
-    "published_at": "2026-11-25T15:33:40Z",
-    "updated_at": "2026-11-25T16:28:06Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hagel (lower-body) was activated off IR and will be a game-time decision vs. Carolina on Wednesday."
-  },
-  "147896": {
-    "published_at": "2026-11-25T15:34:11Z",
-    "updated_at": "2026-11-25T16:28:26Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Girgensons (upper-body) will be a game-time decision vs. Carolina on Wednesday."
-  },
-  "147899": {
-    "published_at": "2026-11-25T15:39:42Z",
-    "updated_at": "2026-11-25T15:57:48Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Barkov (knee) will return vs. Ottawa on Wednesday."
-  },
-  "147900": {
-    "published_at": "2026-11-25T15:40:04Z",
-    "updated_at": "2026-11-25T15:58:18Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marchand (knee) will return vs. Ottawa on Wednesday."
-  },
-  "147902": {
-    "published_at": "2026-11-25T15:49:53Z",
-    "updated_at": "2026-11-25T16:04:10Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Samuelsson (maintenance) will be a game-time decision vs. New York on Wednesday."
-  },
-  "147907": {
-    "published_at": "2026-11-25T16:04:39Z",
-    "updated_at": "2026-11-25T16:24:56Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Frost (undisclosed) will be a game-time decision in Pittsburgh on Wednesday."
-  },
-  "147911": {
-    "published_at": "2026-11-25T16:20:31Z",
-    "updated_at": "2026-11-25T16:34:27Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Malkin (upper-body) is available and expected to return vs. Calgary on Wednesday."
-  },
-  "147912": {
-    "published_at": "2026-11-25T16:21:24Z",
-    "updated_at": "2026-11-25T16:35:21Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlile (lower-body) is available and expected to return vs. Calgary on Wednesday."
-  },
-  "147913": {
-    "published_at": "2026-11-25T16:23:13Z",
-    "updated_at": "2026-11-25T16:37:01Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Chinakhov (undisclosed) is out vs. Calgary on Wednesday."
-  },
-  "147914": {
-    "published_at": "2026-11-25T16:24:30Z",
-    "updated_at": "2026-11-25T16:39:22Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (upper-body) has returned to Vancouver and is expected to miss the remainder of their road trip."
-  },
-  "147915": {
-    "published_at": "2026-11-25T16:29:19Z",
-    "updated_at": "2026-11-25T16:39:39Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cernak (illness) will be a game-time decision vs. Carolina on Wednesday."
-  },
-  "147916": {
-    "published_at": "2026-11-25T16:29:43Z",
-    "updated_at": "2026-11-25T16:39:54Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hedman (illness) is a game-time decision vs. Carolina on Wednesday."
-  },
-  "147918": {
-    "published_at": "2026-11-25T16:32:14Z",
-    "updated_at": "2026-11-25T17:05:08Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Monahan (undisclosed) will return vs. New Jersey on Wednesday."
-  },
-  "147919": {
-    "published_at": "2026-11-25T16:33:10Z",
-    "updated_at": "2026-11-25T17:06:53Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Frost (undisclosed) skated on Wednesday but will remain out vs. Pittsburgh."
-  },
-  "147933": {
-    "published_at": "2026-11-25T17:22:46Z",
-    "updated_at": "2026-11-25T17:49:41Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Myers (upper-body) will return vs. Nashville on Wednesday."
-  },
-  "147935": {
-    "published_at": "2026-11-25T17:28:05Z",
-    "updated_at": "2026-11-25T17:52:42Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Miller (illness) will be a game-time decision in Tampa Bay on Wednesday."
-  },
-  "147938": {
-    "published_at": "2026-11-25T18:05:13Z",
-    "updated_at": "2026-11-25T18:23:46Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Makar (lower-body) will return vs. Montreal on Wednesday."
-  },
-  "147944": {
-    "published_at": "2026-11-25T18:21:24Z",
-    "updated_at": "2026-11-25T18:36:57Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marchenko (lower-body) returned to practice as a full participant on Wednesday."
-  },
-  "147948": {
-    "published_at": "2026-11-25T19:01:40Z",
-    "updated_at": "2026-11-25T19:48:48Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Sennecke (upper-body) is considered day-to-day."
-  },
-  "147949": {
-    "published_at": "2026-11-25T19:02:35Z",
-    "updated_at": "2026-11-25T19:50:47Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Poehling (sprained ACL) is hopeful to return this weekend."
-  },
-  "147950": {
-    "published_at": "2026-11-25T19:03:05Z",
-    "updated_at": "2026-11-25T19:51:19Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlsson (upper-body) will remain out on Wednesday and is considered day-to-day."
-  },
-  "147955": {
-    "published_at": "2026-11-25T20:10:59Z",
-    "updated_at": "2026-11-25T20:17:32Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marchenko (lower-body) is expected to return vs. Boston on Friday."
-  },
-  "147956": {
-    "published_at": "2026-11-25T20:37:36Z",
-    "updated_at": "2026-11-25T21:18:41Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Snuggerud (upper-body) is out vs. New York on Wednesday."
-  },
-  "147957": {
-    "published_at": "2026-11-25T20:39:14Z",
-    "updated_at": "2026-11-25T21:19:29Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buchnevich (upper-body) is out vs. New York on Wednesday."
-  },
-  "147963": {
-    "published_at": "2026-11-25T23:33:02Z",
-    "updated_at": "2026-11-25T23:33:02Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hedman (illness) is out vs. Carolina on Wednesday."
-  },
-  "147964": {
-    "published_at": "2026-11-25T23:33:25Z",
-    "updated_at": "2026-11-25T23:33:25Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cernak (illness) is out vs. Carolina on Wednesday."
-  },
-  "147965": {
-    "published_at": "2026-11-25T23:33:55Z",
-    "updated_at": "2026-11-25T23:33:55Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Miller (illness) is out vs. Tampa Bay on Wednesday."
-  },
-  "147966": {
-    "published_at": "2026-11-25T23:36:17Z",
-    "updated_at": "2026-11-25T23:36:17Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Samuelsson (maintenance) is expected to play vs. New York on Wednesday."
-  },
-  "147973": {
-    "published_at": "2026-11-25T23:43:07Z",
-    "updated_at": "2026-11-25T23:43:07Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ritchie (lower-body) will return vs. St. Louis on Wednesday."
-  },
-  "147978": {
-    "published_at": "2026-11-26T01:19:08Z",
-    "updated_at": "2026-11-26T01:19:08Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Frondell (lower-body) will play on Wednesday."
-  },
-  "147979": {
-    "published_at": "2026-11-26T01:19:31Z",
-    "updated_at": "2026-11-26T01:19:31Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bertuzzi (illness) will not play on Wednesday."
-  },
   "147983": {
     "published_at": "2026-11-26T19:04:31Z",
     "updated_at": "2026-11-26T21:34:32Z",
@@ -1182,5 +926,261 @@
     "timeline": "",
     "surgery": false,
     "headline": "Hughes (upper-body) is close to returning but will remain out on Tuesday in Anaheim."
+  },
+  "148374": {
+    "published_at": "2026-12-01T23:37:03Z",
+    "updated_at": "2026-12-01T23:37:03Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Buium (lower-body) will not play on Tuesday."
+  },
+  "148375": {
+    "published_at": "2026-12-01T23:37:45Z",
+    "updated_at": "2026-12-01T23:37:45Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pettersson (upper-body) will not play Tuesday in Washington."
+  },
+  "148379": {
+    "published_at": "2026-12-02T00:08:30Z",
+    "updated_at": "2026-12-02T00:08:30Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Trouba (lower-body) is on the ice for warmups and is expected to play Tuesday."
+  },
+  "148381": {
+    "published_at": "2026-12-02T00:32:56Z",
+    "updated_at": "2026-12-02T00:32:56Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dach (undisclosed) is on the ice for warmups and is expected to play Tuesday."
+  },
+  "148388": {
+    "published_at": "2026-12-02T02:32:35Z",
+    "updated_at": "2026-12-02T02:32:35Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Mittelstadt left Tuesday's game with a lower-body injury and is not expected to return."
+  },
+  "148390": {
+    "published_at": "2026-12-02T04:44:27Z",
+    "updated_at": "2026-12-02T04:44:27Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bratt (upper-body) is expected to be out vs. Ottawa on Thursday."
+  },
+  "148391": {
+    "published_at": "2026-12-02T04:46:34Z",
+    "updated_at": "2026-12-02T04:46:34Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Faksa (lower-body) left Tuesday's game vs. Seattle and will not return."
+  },
+  "148392": {
+    "published_at": "2026-12-02T04:48:06Z",
+    "updated_at": "2026-12-02T15:09:22Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Connelly (lower-body) left Tuesday's game vs. Los Angeles and will not return."
+  },
+  "148394": {
+    "published_at": "2026-12-02T15:49:44Z",
+    "updated_at": "2026-12-02T16:07:58Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hedman (undisclosed) has been placed on IR."
+  },
+  "148399": {
+    "published_at": "2026-12-02T16:03:54Z",
+    "updated_at": "2026-12-02T16:16:29Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Stankoven (lower-body) returned to practice in a regular jersey on Wednesday."
+  },
+  "148401": {
+    "published_at": "2026-12-02T16:05:31Z",
+    "updated_at": "2026-12-02T17:43:15Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Ehlers (lower-body) returned to practice on Wednesday but is questionable vs. Columbus on Thursday."
+  },
+  "148402": {
+    "published_at": "2026-12-02T16:06:27Z",
+    "updated_at": "2026-12-02T16:24:27Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cernak (illness) has been placed on IR."
+  },
+  "148403": {
+    "published_at": "2026-12-02T16:17:56Z",
+    "updated_at": "2026-12-02T16:25:31Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bolduc (undisclosed) will remain out vs. Tampa Bay on Wednesday."
+  },
+  "148404": {
+    "published_at": "2026-12-02T16:23:19Z",
+    "updated_at": "2026-12-02T16:27:02Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Anderson (lower-body) will return vs. Tampa Bay on Wednesday."
+  },
+  "148405": {
+    "published_at": "2026-12-02T16:25:01Z",
+    "updated_at": "2026-12-02T16:46:43Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Foegele (knee) returned to practice in a full-contact jersey on Wednesday."
+  },
+  "148409": {
+    "published_at": "2026-12-02T16:51:57Z",
+    "updated_at": "2026-12-02T16:58:07Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cirelli (undisclosed) will be a game-time decision in Montreal on Wednesday."
+  },
+  "148411": {
+    "published_at": "2026-12-02T17:01:27Z",
+    "updated_at": "2026-12-02T17:24:10Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Faksa (lower-body) has been placed on IR."
+  },
+  "148412": {
+    "published_at": "2026-12-02T17:15:28Z",
+    "updated_at": "2026-12-02T17:24:49Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Snuggerud (upper-body) has been activated from IR and will return vs. Pittsburgh on Wednesday."
+  },
+  "148413": {
+    "published_at": "2026-12-02T17:16:15Z",
+    "updated_at": "2026-12-02T17:25:19Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Carlo (lower-body) has been activated from IR and is expected to return vs. Pittsburgh on Wednesday."
+  },
+  "148416": {
+    "published_at": "2026-12-02T17:23:03Z",
+    "updated_at": "2026-12-02T17:43:09Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Buchnevich (upper-body) will be a game-time decision vs. Pittsburgh on Wednesday."
+  },
+  "148418": {
+    "published_at": "2026-12-02T17:27:53Z",
+    "updated_at": "2026-12-02T17:37:01Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cooley (undisclosed) returned to practice in a regular jersey on Wednesday."
+  },
+  "148419": {
+    "published_at": "2026-12-02T17:39:06Z",
+    "updated_at": "2026-12-02T17:40:13Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Stankoven (lower-body) is expected to return vs. Columbus on Thursday."
+  },
+  "148420": {
+    "published_at": "2026-12-02T17:40:24Z",
+    "updated_at": "2026-12-02T17:44:19Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Garland (upper-body) is considered day-to-day and will travel on Columbus' road trip."
+  },
+  "148421": {
+    "published_at": "2026-12-02T17:41:23Z",
+    "updated_at": "2026-12-02T17:45:18Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Mateychuk (upper-body) will remain out on Thursday but will travel with Columbus on their upcoming road trip."
+  },
+  "148422": {
+    "published_at": "2026-12-02T17:47:34Z",
+    "updated_at": "2026-12-02T19:13:58Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cooley (undisclosed) will be a game-time decision vs. Winnipeg on Wednesday."
+  },
+  "148425": {
+    "published_at": "2026-12-02T17:53:06Z",
+    "updated_at": "2026-12-02T18:01:28Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Eklund (ankle) resumed skating and is hopeful to return after Christmas."
+  },
+  "148427": {
+    "published_at": "2026-12-02T18:17:09Z",
+    "updated_at": "2026-12-02T18:19:10Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kucherov (undisclosed) is out vs. Montreal on Wednesday."
+  },
+  "148428": {
+    "published_at": "2026-12-02T18:18:08Z",
+    "updated_at": "2026-12-02T18:18:35Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hagel (lower-body) will remain out in Montreal on Wednesday."
+  },
+  "148430": {
+    "published_at": "2026-12-02T18:55:54Z",
+    "updated_at": "2026-12-02T19:01:30Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": true,
+    "headline": "Catton (fractured patella) will be out for the next 5+ months as he recovers from a successful surgery."
+  },
+  "148432": {
+    "published_at": "2026-12-02T19:07:31Z",
+    "updated_at": "2026-12-02T19:09:54Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "But (undisclosed) will be a game-time decision vs. Winnipeg on Wednesday."
+  },
+  "148435": {
+    "published_at": "2026-12-02T19:27:32Z",
+    "updated_at": "2026-12-02T20:56:06Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bertuzzi (illness) has a chance to return on Thursday vs. Nashville."
+  },
+  "148437": {
+    "published_at": "2026-12-02T20:46:56Z",
+    "updated_at": "2026-12-02T20:51:11Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Faksa (lower-body) is out week-to-week."
   }
 }
