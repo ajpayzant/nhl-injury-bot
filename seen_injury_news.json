@@ -1334,5 +1334,77 @@
     "timeline": "",
     "surgery": false,
     "headline": "Hughes (upper-body) will return in Los Angeles on Thursday."
+  },
+  "148511": {
+    "published_at": "2026-12-03T19:54:45Z",
+    "updated_at": "2026-12-03T20:01:48Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Carlsson (upper-body) is hopeful to return vs. Seattle on Friday."
+  },
+  "148512": {
+    "published_at": "2026-12-03T19:55:15Z",
+    "updated_at": "2026-12-03T20:03:01Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Connelly (lower-body) is expected to play vs. Utah on Thursday."
+  },
+  "148521": {
+    "published_at": "2026-12-03T23:34:18Z",
+    "updated_at": "2026-12-03T23:34:18Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dorofeyev (lower-body) will not play Thursday vs. the Sharks."
+  },
+  "148522": {
+    "published_at": "2026-12-03T23:35:07Z",
+    "updated_at": "2026-12-03T23:35:07Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Svechnikov (lower-body) will not play Thursday vs. the Blue Jackets."
+  },
+  "148524": {
+    "published_at": "2026-12-04T00:39:15Z",
+    "updated_at": "2026-12-04T00:39:15Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Benson (upper-body) is on the ice for warmups and expected to play in Calgary."
+  },
+  "148528": {
+    "published_at": "2026-12-04T02:38:56Z",
+    "updated_at": "2026-12-04T02:38:56Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Connelly (lower-body) will play Thursday vs. Utah."
+  },
+  "148529": {
+    "published_at": "2026-12-04T02:53:11Z",
+    "updated_at": "2026-12-04T02:53:11Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "But (undisclosed) will draw into the Mammoth lineup on Thursday."
+  },
+  "148530": {
+    "published_at": "2026-12-04T02:53:38Z",
+    "updated_at": "2026-12-04T02:56:44Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Yamamoto (illness) will not play Thursday in Vegas."
+  },
+  "148534": {
+    "published_at": "2026-12-04T03:06:47Z",
+    "updated_at": "2026-12-04T15:57:05Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Rasmussen (lower-body) left Thursday's game and did not return."
   }
 }
