@@ -1,20 +1,4 @@
 {
-  "148114": {
-    "published_at": "2026-11-28T00:07:03Z",
-    "updated_at": "2026-11-28T00:07:03Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stone (undisclosed) left Friday's game vs. San Jose and is being evaluated."
-  },
-  "148119": {
-    "published_at": "2026-11-28T03:15:06Z",
-    "updated_at": "2026-11-28T03:15:06Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Grubauer (upper-body) left Friday\u2019s game vs. Edmonton and will not return."
-  },
   "148132": {
     "published_at": "2026-11-28T16:05:38Z",
     "updated_at": "2026-11-28T16:05:38Z",
@@ -1262,5 +1246,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "Sherwood (upper-body) will return vs. New York on Friday."
+  },
+  "148604": {
+    "published_at": "2026-12-05T01:47:32Z",
+    "updated_at": "2026-12-05T01:47:43Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pettersson (upper-body) will return to the Canucks lineup on Friday."
   }
 }
