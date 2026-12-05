@@ -1215,6 +1215,102 @@
     "surgery": false,
     "headline": "Rasmussen (lower-body) left Thursday's game and did not return."
   },
+  "148552": {
+    "published_at": "2026-12-04T16:54:03Z",
+    "updated_at": "2026-12-04T17:12:34Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Mittelstadt (lower-body) is hopeful to play vs. Detroit on Saturday."
+  },
+  "148553": {
+    "published_at": "2026-12-04T16:54:29Z",
+    "updated_at": "2026-12-04T17:13:06Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pastrnak (lower-body) is hopeful to return vs. Detroit on Saturday."
+  },
+  "148554": {
+    "published_at": "2026-12-04T16:55:40Z",
+    "updated_at": "2026-12-04T17:14:27Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McKenna (maintenance) missed practice on Friday."
+  },
+  "148555": {
+    "published_at": "2026-12-04T17:01:20Z",
+    "updated_at": "2026-12-04T17:15:10Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bratt (facial injury) has been placed on IR retroactive to December 1st."
+  },
+  "148558": {
+    "published_at": "2026-12-04T17:05:08Z",
+    "updated_at": "2026-12-04T17:41:03Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fox missed practice due to an upper-body injury on Friday and is considered day-to-day."
+  },
+  "148559": {
+    "published_at": "2026-12-04T17:16:17Z",
+    "updated_at": "2026-12-04T17:21:20Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Drury (undisclosed) missed Nashville's practice on Friday."
+  },
+  "148560": {
+    "published_at": "2026-12-04T17:16:43Z",
+    "updated_at": "2026-12-04T17:22:19Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Colton (undisclosed) missed Nashville's practice on Friday."
+  },
+  "148562": {
+    "published_at": "2026-12-04T17:20:39Z",
+    "updated_at": "2026-12-04T17:29:53Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Wallinder (upper-body) is a possibility to return in Boston on Saturday."
+  },
+  "148563": {
+    "published_at": "2026-12-04T17:23:14Z",
+    "updated_at": "2026-12-04T17:30:20Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Rasmussen (lower-body) is out vs. Boston on Saturday and considered day-to-day."
+  },
+  "148567": {
+    "published_at": "2026-12-04T17:50:22Z",
+    "updated_at": "2026-12-04T17:54:48Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McQueen (illness) returned to Anaheim's morning skate on Friday."
+  },
+  "148568": {
+    "published_at": "2026-12-04T17:57:25Z",
+    "updated_at": "2026-12-04T18:49:49Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dewar (lower-body) is expected to be available for Saturday's game vs. New Jersey on Saturday."
+  },
+  "148572": {
+    "published_at": "2026-12-04T18:58:03Z",
+    "updated_at": "2026-12-04T19:02:02Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Carlsson (upper-body) will return vs. Seattle on Friday."
+  },
   "148576": {
     "published_at": "2026-12-04T19:33:20Z",
     "updated_at": "2026-12-04T20:47:39Z",
@@ -1246,6 +1342,30 @@
     "timeline": "",
     "surgery": false,
     "headline": "Sherwood (upper-body) will return vs. New York on Friday."
+  },
+  "148592": {
+    "published_at": "2026-12-04T23:53:54Z",
+    "updated_at": "2026-12-04T23:53:54Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Buchnevich (upper-body) will not play on Friday."
+  },
+  "148594": {
+    "published_at": "2026-12-05T00:08:24Z",
+    "updated_at": "2026-12-05T00:08:24Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Samuelsson blocked a shot late on Thursday and will be a game-time decision on Friday."
+  },
+  "148602": {
+    "published_at": "2026-12-05T01:33:34Z",
+    "updated_at": "2026-12-05T01:33:34Z",
+    "status": "Out",
+    "timeline": "at least 1 month",
+    "surgery": false,
+    "headline": "Samuelsson will miss at least one month with a lower-body injury."
   },
   "148604": {
     "published_at": "2026-12-05T01:47:32Z",
