@@ -1,28 +1,4 @@
 {
-  "148228": {
-    "published_at": "2026-11-29T03:57:10Z",
-    "updated_at": "2026-11-29T03:57:10Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hintz (upper-body) left Saturday's game vs. Utah and will not return."
-  },
-  "148229": {
-    "published_at": "2026-11-29T05:44:22Z",
-    "updated_at": "2026-11-29T05:44:22Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Catton (lower-body) left Saturday\u2019s game vs. Edmonton and will not return."
-  },
-  "148230": {
-    "published_at": "2026-11-29T05:50:40Z",
-    "updated_at": "2026-11-29T05:50:40Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "McMann (upper-body) left Saturday\u2019s game vs. Edmonton and did not return."
-  },
   "148231": {
     "published_at": "2026-11-29T16:04:53Z",
     "updated_at": "2026-11-29T16:04:53Z",
@@ -1087,6 +1063,46 @@
     "surgery": false,
     "headline": "Pettersson (upper-body) will return to the Canucks lineup on Friday."
   },
+  "148644": {
+    "published_at": "2026-12-05T18:33:49Z",
+    "updated_at": "2026-12-05T18:33:49Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Colton (illness) will play vs. Columbus on Saturday."
+  },
+  "148645": {
+    "published_at": "2026-12-05T18:39:38Z",
+    "updated_at": "2026-12-05T18:39:38Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Garland (upper-body) has been activated off IR but is not expected to return vs. Nashville on Saturday."
+  },
+  "148646": {
+    "published_at": "2026-12-05T18:40:07Z",
+    "updated_at": "2026-12-05T18:40:07Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dorofeyev (lower-body) has been placed on IR."
+  },
+  "148650": {
+    "published_at": "2026-12-05T19:08:15Z",
+    "updated_at": "2026-12-05T19:08:15Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Buchnevich (upper-body) practiced on Saturday and is hopeful to return vs. Nashville on Sunday."
+  },
+  "148657": {
+    "published_at": "2026-12-05T19:53:23Z",
+    "updated_at": "2026-12-05T19:53:23Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Marino (upper-body) returned to practice in a full contact jersey on Saturday."
+  },
   "148662": {
     "published_at": "2026-12-05T20:28:51Z",
     "updated_at": "2026-12-05T20:28:51Z",
@@ -1102,6 +1118,46 @@
     "timeline": "",
     "surgery": false,
     "headline": "Greer (upper-body) is expected to return vs. Winnipeg on Sunday."
+  },
+  "148664": {
+    "published_at": "2026-12-05T21:44:15Z",
+    "updated_at": "2026-12-05T21:44:15Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dorofeyev (lower-body) is expected to be out week-to-week."
+  },
+  "148666": {
+    "published_at": "2026-12-05T21:47:25Z",
+    "updated_at": "2026-12-05T21:47:25Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fox (upper-body) will be a game-time decision vs. Colorado on Saturday."
+  },
+  "148668": {
+    "published_at": "2026-12-05T21:53:59Z",
+    "updated_at": "2026-12-05T21:53:59Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Necas (lower-body) will return in New York on Saturday."
+  },
+  "148669": {
+    "published_at": "2026-12-05T21:55:07Z",
+    "updated_at": "2026-12-05T21:55:07Z",
+    "status": "Out",
+    "timeline": "at least 1 week",
+    "surgery": false,
+    "headline": "Blackwood (lower-body) is expected to miss at least a week."
+  },
+  "148673": {
+    "published_at": "2026-12-05T22:16:30Z",
+    "updated_at": "2026-12-05T23:03:02Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vladar (undisclosed) has been placed on IR retroactive to December 4th."
   },
   "148687": {
     "published_at": "2026-12-05T23:48:09Z",
