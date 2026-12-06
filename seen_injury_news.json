@@ -1,44 +1,4 @@
 {
-  "148231": {
-    "published_at": "2026-11-29T16:04:53Z",
-    "updated_at": "2026-11-29T16:04:53Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Garland (upper body) was at practice in a non-contact jersey on Sunday."
-  },
-  "148234": {
-    "published_at": "2026-11-29T17:33:09Z",
-    "updated_at": "2026-11-29T17:33:09Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bertuzzi (illness) will not play on Sunday."
-  },
-  "148235": {
-    "published_at": "2026-11-29T17:33:33Z",
-    "updated_at": "2026-11-29T17:33:33Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Greenway (upper body) will not play on Sunday."
-  },
-  "148240": {
-    "published_at": "2026-11-29T18:32:49Z",
-    "updated_at": "2026-11-29T18:32:49Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hughes (upper body) will not play on Sunday."
-  },
-  "148241": {
-    "published_at": "2026-11-29T18:42:54Z",
-    "updated_at": "2026-11-29T18:42:54Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Yurov (upper body) will not play on Sunday."
-  },
   "148243": {
     "published_at": "2026-11-29T19:07:13Z",
     "updated_at": "2026-11-29T19:07:13Z",
@@ -1159,6 +1119,38 @@
     "surgery": false,
     "headline": "Vladar (undisclosed) has been placed on IR retroactive to December 4th."
   },
+  "148676": {
+    "published_at": "2026-12-05T23:32:05Z",
+    "updated_at": "2026-12-05T23:32:05Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fox (upper-body) is out vs. Colorado on Saturday."
+  },
+  "148678": {
+    "published_at": "2026-12-05T23:33:50Z",
+    "updated_at": "2026-12-05T23:33:50Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dowd (lower-body) is out vs. Winnipeg on Saturday and considered day-to-day."
+  },
+  "148680": {
+    "published_at": "2026-12-05T23:34:56Z",
+    "updated_at": "2026-12-05T23:34:56Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pesce (upper-body) left Saturday's game vs. Pittsburgh and did not return."
+  },
+  "148686": {
+    "published_at": "2026-12-05T23:42:23Z",
+    "updated_at": "2026-12-05T23:42:23Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McKenna (upper-body) is out vs. Carolina on Saturday and is considered day-to-day."
+  },
   "148687": {
     "published_at": "2026-12-05T23:48:09Z",
     "updated_at": "2026-12-05T23:48:09Z",
@@ -1182,5 +1174,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "DeBrusk (lower-body) is out vs. Dallas on Saturday."
+  },
+  "148698": {
+    "published_at": "2026-12-06T02:53:35Z",
+    "updated_at": "2026-12-06T02:53:35Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Korchinski (undisclosed) is expected to be out a while."
   }
 }
