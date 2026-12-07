@@ -1,12 +1,4 @@
 {
-  "148252": {
-    "published_at": "2026-11-30T02:38:08Z",
-    "updated_at": "2026-11-30T02:38:08Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (D) left Sunday's game vs. Boston with an undisclosed injury and will not return."
-  },
   "148281": {
     "published_at": "2026-11-30T17:24:46Z",
     "updated_at": "2026-11-30T17:38:00Z",
@@ -1142,5 +1134,69 @@
     "timeline": "",
     "surgery": false,
     "headline": "Korchinski (undisclosed) is expected to be out a while."
+  },
+  "148700": {
+    "published_at": "2026-12-06T13:54:54Z",
+    "updated_at": "2026-12-06T13:54:54Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Foegele left Saturday's game with an upper-body injury and is questionable to play Sunday."
+  },
+  "148707": {
+    "published_at": "2026-12-06T15:55:01Z",
+    "updated_at": "2026-12-06T15:55:01Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Korchinski (undisclosed) is not expected to play on Sunday."
+  },
+  "148713": {
+    "published_at": "2026-12-06T17:19:40Z",
+    "updated_at": "2026-12-06T17:19:40Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kane (lower-body) remains day-to-day; will not play on Sunday."
+  },
+  "148714": {
+    "published_at": "2026-12-06T17:20:20Z",
+    "updated_at": "2026-12-06T17:20:20Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pulock (shoulder) was a full participant in Sunday's practice but will not play on Monday."
+  },
+  "148720": {
+    "published_at": "2026-12-06T18:05:17Z",
+    "updated_at": "2026-12-06T18:05:17Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Greene (illness) will not play Sunday vs. the Oilers."
+  },
+  "148721": {
+    "published_at": "2026-12-06T18:06:02Z",
+    "updated_at": "2026-12-06T18:06:02Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Lapierre (undisclosed) will not play Sunday vs. the Sharks."
+  },
+  "148727": {
+    "published_at": "2026-12-06T19:55:19Z",
+    "updated_at": "2026-12-06T19:55:19Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Marchment (undisclosed) is listed as a scratch on Sunday."
+  },
+  "148731": {
+    "published_at": "2026-12-06T21:00:49Z",
+    "updated_at": "2026-12-06T21:00:49Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Buchnevich (upper-body) will remain out Sunday vs. the Predators."
   }
 }
