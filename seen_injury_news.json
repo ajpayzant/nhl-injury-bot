@@ -1,124 +1,4 @@
 {
-  "148281": {
-    "published_at": "2026-11-30T17:24:46Z",
-    "updated_at": "2026-11-30T17:38:00Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Tippett (lower-body) will be a game-time decision vs. Toronto on Monday."
-  },
-  "148283": {
-    "published_at": "2026-11-30T17:27:42Z",
-    "updated_at": "2026-11-30T17:38:55Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Duda (lower-body) returned to practice in a full contact jersey on Monday."
-  },
-  "148287": {
-    "published_at": "2026-11-30T17:31:01Z",
-    "updated_at": "2026-11-30T17:44:40Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Schmidt (upper-body) returned to practice in a full contact jersey on Monday."
-  },
-  "148293": {
-    "published_at": "2026-11-30T18:03:30Z",
-    "updated_at": "2026-11-30T18:21:12Z",
-    "status": "Out indefinitely",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hyman (migraine) is out indefinitely."
-  },
-  "148294": {
-    "published_at": "2026-11-30T18:22:58Z",
-    "updated_at": "2026-11-30T19:47:07Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Sergachev (lower-body) is considered week-to-week."
-  },
-  "148295": {
-    "published_at": "2026-11-30T18:23:43Z",
-    "updated_at": "2026-11-30T19:48:35Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cooley (undisclosed) is expected to be out vs. Montreal on Monday and is considered day-to-day."
-  },
-  "148296": {
-    "published_at": "2026-11-30T18:28:59Z",
-    "updated_at": "2026-11-30T19:53:20Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hryckowian (maintenance) missed practice on Monday."
-  },
-  "148297": {
-    "published_at": "2026-11-30T18:29:49Z",
-    "updated_at": "2026-11-30T19:54:40Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hintz (upper-body) missed practice on Monday but will travel on Dallas' upcoming road trip."
-  },
-  "148298": {
-    "published_at": "2026-11-30T18:34:13Z",
-    "updated_at": "2026-11-30T19:56:26Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Brossoit (illness) missed practice on Monday."
-  },
-  "148299": {
-    "published_at": "2026-11-30T18:44:59Z",
-    "updated_at": "2026-11-30T19:58:09Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Trouba (lower-body) will be a game-time decision in New Jersey on Tuesday."
-  },
-  "148300": {
-    "published_at": "2026-11-30T19:08:01Z",
-    "updated_at": "2026-11-30T20:01:01Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Demidov (lower body) will return to the lineup on Monday."
-  },
-  "148301": {
-    "published_at": "2026-11-30T19:08:25Z",
-    "updated_at": "2026-11-30T20:02:05Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bolduc (undisclosed) will not play on Monday."
-  },
-  "148304": {
-    "published_at": "2026-11-30T19:10:07Z",
-    "updated_at": "2026-11-30T20:33:43Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Catton (lower body) has been placed on IR."
-  },
-  "148305": {
-    "published_at": "2026-11-30T19:10:26Z",
-    "updated_at": "2026-11-30T20:39:43Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "McMann (upper body) has been placed on IR."
-  },
-  "148307": {
-    "published_at": "2026-11-30T20:24:52Z",
-    "updated_at": "2026-11-30T20:41:03Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stone is day-to-day with an upper-body injury."
-  },
   "148311": {
     "published_at": "2026-11-30T23:41:09Z",
     "updated_at": "2026-12-01T17:16:05Z",
@@ -1198,5 +1078,85 @@
     "timeline": "",
     "surgery": false,
     "headline": "Buchnevich (upper-body) will remain out Sunday vs. the Predators."
+  },
+  "148734": {
+    "published_at": "2026-12-06T23:24:30Z",
+    "updated_at": "2026-12-06T23:24:30Z",
+    "status": "Out indefinitely",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Foegele is out indefinitely with a fractured jaw."
+  },
+  "148737": {
+    "published_at": "2026-12-06T23:39:54Z",
+    "updated_at": "2026-12-06T23:39:54Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Demidov (undisclosed) will not play on Sunday; he's considered day-to-day."
+  },
+  "148738": {
+    "published_at": "2026-12-06T23:40:51Z",
+    "updated_at": "2026-12-06T23:40:51Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bolduc (undisclosed) is expected to remain sidelined for another week."
+  },
+  "148745": {
+    "published_at": "2026-12-07T05:21:12Z",
+    "updated_at": "2026-12-07T05:21:12Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Washe left Sunday's game vs. Winnipeg with a lower-body injury and did not return."
+  },
+  "148791": {
+    "published_at": "2026-12-07T17:36:22Z",
+    "updated_at": "2026-12-07T19:00:15Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Garland (upper-body) will return to the Blue Jackets lineup vs. Tampa Bay on Monday."
+  },
+  "148793": {
+    "published_at": "2026-12-07T18:02:17Z",
+    "updated_at": "2026-12-07T18:24:36Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kane (lower-body) will not travel on Chicago's upcoming road trip."
+  },
+  "148796": {
+    "published_at": "2026-12-07T18:23:05Z",
+    "updated_at": "2026-12-07T18:25:23Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Greene (illness) will travel on Chicago's upcoming road trip."
+  },
+  "148797": {
+    "published_at": "2026-12-07T18:34:13Z",
+    "updated_at": "2026-12-07T18:42:10Z",
+    "status": "Month-to-month",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Faksa (lower-body) is considered month-to-month."
+  },
+  "148800": {
+    "published_at": "2026-12-07T19:16:31Z",
+    "updated_at": "2026-12-07T19:27:25Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hanifin (undisclosed) is expected to return vs. Montreal on Tuesday."
+  },
+  "148802": {
+    "published_at": "2026-12-07T20:31:36Z",
+    "updated_at": "2026-12-07T20:51:28Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": true,
+    "headline": "Sandin (ACL surgery) will return and make his season debut in Vancouver on Monday."
   }
 }
