@@ -1,44 +1,4 @@
 {
-  "148311": {
-    "published_at": "2026-11-30T23:41:09Z",
-    "updated_at": "2026-12-01T17:16:05Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stankoven (lower-body) will not play on Monday."
-  },
-  "148313": {
-    "published_at": "2026-11-30T23:43:09Z",
-    "updated_at": "2026-11-30T23:43:09Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Rakell (lower-body) will be back in the Penguins lineup on Monday."
-  },
-  "148316": {
-    "published_at": "2026-12-01T00:02:12Z",
-    "updated_at": "2026-12-01T00:02:12Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "The Mammoth have placed Mikhail Sergachev (lower-body) on IR."
-  },
-  "148317": {
-    "published_at": "2026-12-01T00:02:55Z",
-    "updated_at": "2026-12-01T00:02:55Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "The Mammoth have activated Artem Duda (lower-body) from IR."
-  },
-  "148320": {
-    "published_at": "2026-12-01T00:13:59Z",
-    "updated_at": "2026-12-01T00:13:59Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bertuzzi (illness) will not play Monday in Winnipeg."
-  },
   "148325": {
     "published_at": "2026-12-01T15:23:47Z",
     "updated_at": "2026-12-01T15:50:10Z",
@@ -1110,6 +1070,94 @@
     "timeline": "",
     "surgery": false,
     "headline": "Washe left Sunday's game vs. Winnipeg with a lower-body injury and did not return."
+  },
+  "148765": {
+    "published_at": "2026-12-07T16:15:58Z",
+    "updated_at": "2026-12-07T16:30:33Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hedman (undisclosed) will return vs. Columbus on Monday."
+  },
+  "148766": {
+    "published_at": "2026-12-07T16:16:52Z",
+    "updated_at": "2026-12-07T16:57:44Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fox (upper-body) will be a game-time decision vs. New Jersey on Monday."
+  },
+  "148770": {
+    "published_at": "2026-12-07T16:19:50Z",
+    "updated_at": "2026-12-07T16:34:40Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McKenna (upper-body) returned to practice on Monday."
+  },
+  "148771": {
+    "published_at": "2026-12-07T16:21:46Z",
+    "updated_at": "2026-12-07T16:35:56Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pesce (throat) is out vs. New York on Monday."
+  },
+  "148774": {
+    "published_at": "2026-12-07T16:35:42Z",
+    "updated_at": "2026-12-07T16:40:38Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "O'Reilly (undisclosed) is hopeful to resume skating on Wednesday."
+  },
+  "148775": {
+    "published_at": "2026-12-07T16:37:19Z",
+    "updated_at": "2026-12-07T16:41:53Z",
+    "status": "Out",
+    "timeline": "3-4 weeks",
+    "surgery": false,
+    "headline": "Vladar (lower-body) is out for the next 3-4 weeks."
+  },
+  "148776": {
+    "published_at": "2026-12-07T16:39:55Z",
+    "updated_at": "2026-12-07T16:42:32Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cernak (illness) is hopeful to return vs. Boston on Thursday."
+  },
+  "148777": {
+    "published_at": "2026-12-07T16:46:19Z",
+    "updated_at": "2026-12-07T17:01:21Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pastrnak (maintenance) missed practice on Monday but is expected to play vs. Florida on Tuesday."
+  },
+  "148782": {
+    "published_at": "2026-12-07T16:54:19Z",
+    "updated_at": "2026-12-07T17:40:26Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McCabe (maintenance) missed practice on Monday."
+  },
+  "148783": {
+    "published_at": "2026-12-07T16:54:41Z",
+    "updated_at": "2026-12-07T17:41:31Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Ekman-Larsson (maintenance) missed practice on Monday."
+  },
+  "148789": {
+    "published_at": "2026-12-07T17:18:23Z",
+    "updated_at": "2026-12-07T17:46:30Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Wallinder (upper-body) is cleared to return vs. New Jersey on Wednesday."
   },
   "148791": {
     "published_at": "2026-12-07T17:36:22Z",
