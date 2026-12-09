@@ -1,68 +1,4 @@
 {
-  "148374": {
-    "published_at": "2026-12-01T23:37:03Z",
-    "updated_at": "2026-12-01T23:37:03Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buium (lower-body) will not play on Tuesday."
-  },
-  "148375": {
-    "published_at": "2026-12-01T23:37:45Z",
-    "updated_at": "2026-12-01T23:37:45Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (upper-body) will not play Tuesday in Washington."
-  },
-  "148379": {
-    "published_at": "2026-12-02T00:08:30Z",
-    "updated_at": "2026-12-02T00:08:30Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Trouba (lower-body) is on the ice for warmups and is expected to play Tuesday."
-  },
-  "148381": {
-    "published_at": "2026-12-02T00:32:56Z",
-    "updated_at": "2026-12-02T00:32:56Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Dach (undisclosed) is on the ice for warmups and is expected to play Tuesday."
-  },
-  "148388": {
-    "published_at": "2026-12-02T02:32:35Z",
-    "updated_at": "2026-12-02T02:32:35Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Mittelstadt left Tuesday's game with a lower-body injury and is not expected to return."
-  },
-  "148390": {
-    "published_at": "2026-12-02T04:44:27Z",
-    "updated_at": "2026-12-02T04:44:27Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bratt (upper-body) is expected to be out vs. Ottawa on Thursday."
-  },
-  "148391": {
-    "published_at": "2026-12-02T04:46:34Z",
-    "updated_at": "2026-12-02T04:46:34Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Faksa (lower-body) left Tuesday's game vs. Seattle and will not return."
-  },
-  "148392": {
-    "published_at": "2026-12-02T04:48:06Z",
-    "updated_at": "2026-12-02T15:09:22Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Connelly (lower-body) left Tuesday's game vs. Los Angeles and will not return."
-  },
   "148394": {
     "published_at": "2026-12-02T15:49:44Z",
     "updated_at": "2026-12-02T16:07:58Z",
@@ -1134,5 +1070,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "Marchment (undisclosed) will remain out on Tuesday and is questionable to return vs. Los Angeles on Wednesday."
+  },
+  "148901": {
+    "published_at": "2026-12-09T04:24:49Z",
+    "updated_at": "2026-12-09T04:24:49Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Samoskevich left Tuesday\u2019s game vs. San Jose with an upper-body injury and will not return."
   }
 }
