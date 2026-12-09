@@ -1,164 +1,4 @@
 {
-  "148394": {
-    "published_at": "2026-12-02T15:49:44Z",
-    "updated_at": "2026-12-02T16:07:58Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hedman (undisclosed) has been placed on IR."
-  },
-  "148399": {
-    "published_at": "2026-12-02T16:03:54Z",
-    "updated_at": "2026-12-02T16:16:29Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stankoven (lower-body) returned to practice in a regular jersey on Wednesday."
-  },
-  "148401": {
-    "published_at": "2026-12-02T16:05:31Z",
-    "updated_at": "2026-12-02T17:43:15Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ehlers (lower-body) returned to practice on Wednesday but is questionable vs. Columbus on Thursday."
-  },
-  "148402": {
-    "published_at": "2026-12-02T16:06:27Z",
-    "updated_at": "2026-12-02T16:24:27Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cernak (illness) has been placed on IR."
-  },
-  "148403": {
-    "published_at": "2026-12-02T16:17:56Z",
-    "updated_at": "2026-12-02T16:25:31Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bolduc (undisclosed) will remain out vs. Tampa Bay on Wednesday."
-  },
-  "148404": {
-    "published_at": "2026-12-02T16:23:19Z",
-    "updated_at": "2026-12-02T16:27:02Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Anderson (lower-body) will return vs. Tampa Bay on Wednesday."
-  },
-  "148405": {
-    "published_at": "2026-12-02T16:25:01Z",
-    "updated_at": "2026-12-02T16:46:43Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Foegele (knee) returned to practice in a full-contact jersey on Wednesday."
-  },
-  "148409": {
-    "published_at": "2026-12-02T16:51:57Z",
-    "updated_at": "2026-12-02T16:58:07Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cirelli (undisclosed) will be a game-time decision in Montreal on Wednesday."
-  },
-  "148411": {
-    "published_at": "2026-12-02T17:01:27Z",
-    "updated_at": "2026-12-02T17:24:10Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Faksa (lower-body) has been placed on IR."
-  },
-  "148412": {
-    "published_at": "2026-12-02T17:15:28Z",
-    "updated_at": "2026-12-02T17:24:49Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Snuggerud (upper-body) has been activated from IR and will return vs. Pittsburgh on Wednesday."
-  },
-  "148413": {
-    "published_at": "2026-12-02T17:16:15Z",
-    "updated_at": "2026-12-02T17:25:19Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlo (lower-body) has been activated from IR and is expected to return vs. Pittsburgh on Wednesday."
-  },
-  "148416": {
-    "published_at": "2026-12-02T17:23:03Z",
-    "updated_at": "2026-12-02T17:43:09Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buchnevich (upper-body) will be a game-time decision vs. Pittsburgh on Wednesday."
-  },
-  "148418": {
-    "published_at": "2026-12-02T17:27:53Z",
-    "updated_at": "2026-12-02T17:37:01Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cooley (undisclosed) returned to practice in a regular jersey on Wednesday."
-  },
-  "148419": {
-    "published_at": "2026-12-02T17:39:06Z",
-    "updated_at": "2026-12-02T17:40:13Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stankoven (lower-body) is expected to return vs. Columbus on Thursday."
-  },
-  "148420": {
-    "published_at": "2026-12-02T17:40:24Z",
-    "updated_at": "2026-12-02T17:44:19Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Garland (upper-body) is considered day-to-day and will travel on Columbus' road trip."
-  },
-  "148421": {
-    "published_at": "2026-12-02T17:41:23Z",
-    "updated_at": "2026-12-02T17:45:18Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Mateychuk (upper-body) will remain out on Thursday but will travel with Columbus on their upcoming road trip."
-  },
-  "148422": {
-    "published_at": "2026-12-02T17:47:34Z",
-    "updated_at": "2026-12-02T19:13:58Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cooley (undisclosed) will be a game-time decision vs. Winnipeg on Wednesday."
-  },
-  "148425": {
-    "published_at": "2026-12-02T17:53:06Z",
-    "updated_at": "2026-12-02T18:01:28Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Eklund (ankle) resumed skating and is hopeful to return after Christmas."
-  },
-  "148427": {
-    "published_at": "2026-12-02T18:17:09Z",
-    "updated_at": "2026-12-02T18:19:10Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kucherov (undisclosed) is out vs. Montreal on Wednesday."
-  },
-  "148428": {
-    "published_at": "2026-12-02T18:18:08Z",
-    "updated_at": "2026-12-02T18:18:35Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hagel (lower-body) will remain out in Montreal on Wednesday."
-  },
   "148430": {
     "published_at": "2026-12-02T18:55:54Z",
     "updated_at": "2026-12-02T19:01:30Z",
@@ -1071,9 +911,73 @@
     "surgery": false,
     "headline": "Marchment (undisclosed) will remain out on Tuesday and is questionable to return vs. Los Angeles on Wednesday."
   },
+  "148874": {
+    "published_at": "2026-12-08T21:04:26Z",
+    "updated_at": "2026-12-08T21:09:44Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McMann (upper-body) has been activated from IR."
+  },
+  "148876": {
+    "published_at": "2026-12-08T21:48:14Z",
+    "updated_at": "2026-12-08T22:15:16Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Svechnikov (lower-body) will return vs. New York on Tuesday."
+  },
+  "148881": {
+    "published_at": "2026-12-08T23:34:05Z",
+    "updated_at": "2026-12-08T23:34:05Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Iafallo (undisclosed) will not play Tuesday vs. the Flyers."
+  },
+  "148882": {
+    "published_at": "2026-12-08T23:34:24Z",
+    "updated_at": "2026-12-08T23:34:24Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Martone (illness) will not play Tuesday in Winnipeg."
+  },
+  "148883": {
+    "published_at": "2026-12-08T23:34:46Z",
+    "updated_at": "2026-12-08T23:34:46Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Demidov (undisclosed) will remain out Tuesday vs. the Golden Knights."
+  },
+  "148884": {
+    "published_at": "2026-12-08T23:35:17Z",
+    "updated_at": "2026-12-08T23:35:17Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Guhle (upper-body) will return to the Canadiens lineup on Tuesday."
+  },
+  "148885": {
+    "published_at": "2026-12-09T00:02:47Z",
+    "updated_at": "2026-12-09T00:02:47Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Washe suffered a leg laceration and a hamstring injury and will be out of the lineup on a week-to-week basis."
+  },
+  "148897": {
+    "published_at": "2026-12-09T00:32:00Z",
+    "updated_at": "2026-12-09T00:32:00Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bourque (upper-body) will not play Tuesday and is considered day-to-day."
+  },
   "148901": {
     "published_at": "2026-12-09T04:24:49Z",
-    "updated_at": "2026-12-09T04:24:49Z",
+    "updated_at": "2026-12-09T15:31:49Z",
     "status": "Left game",
     "timeline": "",
     "surgery": false,
