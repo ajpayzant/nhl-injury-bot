@@ -1,212 +1,4 @@
 {
-  "148448": {
-    "published_at": "2026-12-03T15:25:29Z",
-    "updated_at": "2026-12-03T15:25:29Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Dewar (lower-body) left Wednesday's game vs. St. Louis and did not return."
-  },
-  "148454": {
-    "published_at": "2026-12-03T15:53:04Z",
-    "updated_at": "2026-12-03T16:15:18Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Foegele (knee) will return vs. New Jersey on Thursday."
-  },
-  "148456": {
-    "published_at": "2026-12-03T15:56:21Z",
-    "updated_at": "2026-12-03T16:09:14Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Sherwood (upper-body) returned to practice in a regular jersey on Thursday."
-  },
-  "148457": {
-    "published_at": "2026-12-03T15:58:39Z",
-    "updated_at": "2026-12-03T16:12:26Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ristolainen (upper-body) will play vs. the Islanders on Thursday."
-  },
-  "148459": {
-    "published_at": "2026-12-03T16:02:50Z",
-    "updated_at": "2026-12-03T16:12:51Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Yurov (upper-body) has been placed on IR."
-  },
-  "148462": {
-    "published_at": "2026-12-03T16:22:19Z",
-    "updated_at": "2026-12-03T16:42:11Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hall (undisclosed) will be a game-time decision vs. Columbus on Thursday."
-  },
-  "148463": {
-    "published_at": "2026-12-03T16:23:07Z",
-    "updated_at": "2026-12-03T16:46:03Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Svechnikov (undisclosed) will be a game-time decision vs. Columbus on Thursday."
-  },
-  "148466": {
-    "published_at": "2026-12-03T16:27:28Z",
-    "updated_at": "2026-12-03T16:50:14Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ehlers (lower-body) will remain out vs. Columbus on Thursday."
-  },
-  "148470": {
-    "published_at": "2026-12-03T16:34:59Z",
-    "updated_at": "2026-12-03T16:59:27Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stankoven (lower-body) will return vs. Columbus on Thursday."
-  },
-  "148473": {
-    "published_at": "2026-12-03T16:56:01Z",
-    "updated_at": "2026-12-03T17:15:43Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bratt (upper-body) will be out vs. Ottawa on Thursday."
-  },
-  "148480": {
-    "published_at": "2026-12-03T17:23:12Z",
-    "updated_at": "2026-12-03T18:12:40Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Svechkov (undisclosed) is out vs. Detroit on Thursday."
-  },
-  "148481": {
-    "published_at": "2026-12-03T17:27:34Z",
-    "updated_at": "2026-12-03T18:15:54Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bratt (upper-body) is out on Thursday and will miss the remainder of the road trip."
-  },
-  "148483": {
-    "published_at": "2026-12-03T17:34:40Z",
-    "updated_at": "2026-12-03T18:49:38Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Blackwood is dealing with a lower-body injury ahead of Colorado's game vs. Detroit on Thursday."
-  },
-  "148491": {
-    "published_at": "2026-12-03T18:06:46Z",
-    "updated_at": "2026-12-03T18:34:07Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Benson (upper-body) is a game-time decision in Calgary on Thursday."
-  },
-  "148493": {
-    "published_at": "2026-12-03T18:15:30Z",
-    "updated_at": "2026-12-03T18:37:52Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bertuzzi (illness) is expected to return vs. Nashville on Thursday."
-  },
-  "148497": {
-    "published_at": "2026-12-03T18:28:06Z",
-    "updated_at": "2026-12-03T18:48:27Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buium is out week-to-week with a lower-body injury."
-  },
-  "148498": {
-    "published_at": "2026-12-03T18:28:40Z",
-    "updated_at": "2026-12-03T18:48:52Z",
-    "status": "Out indefinitely",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Chytil is out indefinitely with an upper-body injury."
-  },
-  "148499": {
-    "published_at": "2026-12-03T18:29:18Z",
-    "updated_at": "2026-12-03T18:49:48Z",
-    "status": "Out indefinitely",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (upper-body) will remain out this weekend and has no timeline to return."
-  },
-  "148500": {
-    "published_at": "2026-12-03T18:30:29Z",
-    "updated_at": "2026-12-03T18:50:48Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlsson (upper-body) returned to practice on Thursday."
-  },
-  "148504": {
-    "published_at": "2026-12-03T18:56:11Z",
-    "updated_at": "2026-12-03T19:52:26Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hanifin (undisclosed) returned to practice in a non-contact jersey on Thursday."
-  },
-  "148505": {
-    "published_at": "2026-12-03T19:09:21Z",
-    "updated_at": "2026-12-03T19:53:15Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hughes (upper-body) will return in Los Angeles on Thursday."
-  },
-  "148511": {
-    "published_at": "2026-12-03T19:54:45Z",
-    "updated_at": "2026-12-03T20:01:48Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carlsson (upper-body) is hopeful to return vs. Seattle on Friday."
-  },
-  "148512": {
-    "published_at": "2026-12-03T19:55:15Z",
-    "updated_at": "2026-12-03T20:03:01Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Connelly (lower-body) is expected to play vs. Utah on Thursday."
-  },
-  "148521": {
-    "published_at": "2026-12-03T23:34:18Z",
-    "updated_at": "2026-12-03T23:34:18Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Dorofeyev (lower-body) will not play Thursday vs. the Sharks."
-  },
-  "148522": {
-    "published_at": "2026-12-03T23:35:07Z",
-    "updated_at": "2026-12-03T23:35:07Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Svechnikov (lower-body) will not play Thursday vs. the Blue Jackets."
-  },
-  "148524": {
-    "published_at": "2026-12-04T00:39:15Z",
-    "updated_at": "2026-12-04T00:39:15Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Benson (upper-body) is on the ice for warmups and expected to play in Calgary."
-  },
   "148528": {
     "published_at": "2026-12-04T02:38:56Z",
     "updated_at": "2026-12-04T02:38:56Z",
@@ -1014,5 +806,149 @@
     "timeline": "",
     "surgery": false,
     "headline": "Demidov's (undisclosed) return on Thursday vs. Anaheim is up in the air."
+  },
+  "148930": {
+    "published_at": "2026-12-09T20:07:17Z",
+    "updated_at": "2026-12-09T22:42:19Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bourque (upper body) returned to practice on Wednesday."
+  },
+  "148931": {
+    "published_at": "2026-12-09T21:07:35Z",
+    "updated_at": "2026-12-09T22:43:45Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Washe (hamstring/laceration) has been placed on IR."
+  },
+  "148933": {
+    "published_at": "2026-12-09T21:37:10Z",
+    "updated_at": "2026-12-09T22:40:14Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pastrnak (lower-body) has been placed on IR."
+  },
+  "148937": {
+    "published_at": "2026-12-09T22:50:31Z",
+    "updated_at": "2026-12-09T22:50:31Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Marchment (lower-body) is a game-time decision in Los Angeles on Wednesday."
+  },
+  "148941": {
+    "published_at": "2026-12-10T02:22:51Z",
+    "updated_at": "2026-12-10T02:22:51Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Marchment (lower-body) returns to the Sharks lineup on Wednesday."
+  },
+  "149008": {
+    "published_at": "2026-12-10T18:18:21Z",
+    "updated_at": "2026-12-10T18:31:32Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Drysdale (maintenance) missed practice on Thursday."
+  },
+  "149009": {
+    "published_at": "2026-12-10T18:19:03Z",
+    "updated_at": "2026-12-10T18:33:05Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Martone (illness) has a chance to return vs. Calgary on Friday."
+  },
+  "149010": {
+    "published_at": "2026-12-10T18:41:15Z",
+    "updated_at": "2026-12-10T19:07:12Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Schmidt (upper-body) is expected to return vs. St. Louis on Thursday."
+  },
+  "149012": {
+    "published_at": "2026-12-10T18:44:19Z",
+    "updated_at": "2026-12-10T19:10:55Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Schmaltz (lower-body) will be a game-time decision vs. St. Louis on Thursday."
+  },
+  "149015": {
+    "published_at": "2026-12-10T19:00:49Z",
+    "updated_at": "2026-12-10T19:16:08Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Terry is out week-to-week with a lower-body injury."
+  },
+  "149016": {
+    "published_at": "2026-12-10T19:20:22Z",
+    "updated_at": "2026-12-10T19:25:55Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Wedgewood (lower-body) is not likely to be an option on Saturday vs. Washington."
+  },
+  "149017": {
+    "published_at": "2026-12-10T19:22:14Z",
+    "updated_at": "2026-12-10T19:29:38Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Svechkov (undisclosed) is expected to be available on Saturday vs. Washington."
+  },
+  "149018": {
+    "published_at": "2026-12-10T19:32:52Z",
+    "updated_at": "2026-12-10T19:36:27Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bourque (upper-body) will be a game-time decision in Vancouver on Thursday."
+  },
+  "149022": {
+    "published_at": "2026-12-10T20:08:56Z",
+    "updated_at": "2026-12-10T20:52:48Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Robertson (lower-body) has been activated from IR."
+  },
+  "149028": {
+    "published_at": "2026-12-10T23:34:21Z",
+    "updated_at": "2026-12-10T23:34:21Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kozak (undisclosed) will return vs. Edmonton on Thursday."
+  },
+  "149031": {
+    "published_at": "2026-12-10T23:42:29Z",
+    "updated_at": "2026-12-10T23:42:29Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Robertson (lower-body) will return in Florida on Thursday."
+  },
+  "149036": {
+    "published_at": "2026-12-11T00:37:23Z",
+    "updated_at": "2026-12-11T00:37:23Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Schmaltz (lower-body) has been activated from IR and is expected to play on Thursday."
+  },
+  "149037": {
+    "published_at": "2026-12-11T00:37:43Z",
+    "updated_at": "2026-12-11T00:37:43Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Marino (upper-body) has been activated from IR and is expected to play on Thursday."
   }
 }
