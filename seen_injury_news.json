@@ -1,140 +1,4 @@
 {
-  "148644": {
-    "published_at": "2026-12-05T18:33:49Z",
-    "updated_at": "2026-12-05T18:33:49Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Colton (illness) will play vs. Columbus on Saturday."
-  },
-  "148645": {
-    "published_at": "2026-12-05T18:39:38Z",
-    "updated_at": "2026-12-05T18:39:38Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Garland (upper-body) has been activated off IR but is not expected to return vs. Nashville on Saturday."
-  },
-  "148646": {
-    "published_at": "2026-12-05T18:40:07Z",
-    "updated_at": "2026-12-05T18:40:07Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Dorofeyev (lower-body) has been placed on IR."
-  },
-  "148650": {
-    "published_at": "2026-12-05T19:08:15Z",
-    "updated_at": "2026-12-05T19:08:15Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buchnevich (upper-body) practiced on Saturday and is hopeful to return vs. Nashville on Sunday."
-  },
-  "148657": {
-    "published_at": "2026-12-05T19:53:23Z",
-    "updated_at": "2026-12-05T19:53:23Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marino (upper-body) returned to practice in a full contact jersey on Saturday."
-  },
-  "148662": {
-    "published_at": "2026-12-05T20:28:51Z",
-    "updated_at": "2026-12-05T20:28:51Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Yamamoto will be a game-time decision vs. Los Angeles but is unlikely to play."
-  },
-  "148663": {
-    "published_at": "2026-12-05T20:51:54Z",
-    "updated_at": "2026-12-05T20:51:54Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Greer (upper-body) is expected to return vs. Winnipeg on Sunday."
-  },
-  "148664": {
-    "published_at": "2026-12-05T21:44:15Z",
-    "updated_at": "2026-12-05T21:44:15Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Dorofeyev (lower-body) is expected to be out week-to-week."
-  },
-  "148666": {
-    "published_at": "2026-12-05T21:47:25Z",
-    "updated_at": "2026-12-05T21:47:25Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Fox (upper-body) will be a game-time decision vs. Colorado on Saturday."
-  },
-  "148668": {
-    "published_at": "2026-12-05T21:53:59Z",
-    "updated_at": "2026-12-05T21:53:59Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Necas (lower-body) will return in New York on Saturday."
-  },
-  "148669": {
-    "published_at": "2026-12-05T21:55:07Z",
-    "updated_at": "2026-12-05T21:55:07Z",
-    "status": "Out",
-    "timeline": "at least 1 week",
-    "surgery": false,
-    "headline": "Blackwood (lower-body) is expected to miss at least a week."
-  },
-  "148673": {
-    "published_at": "2026-12-05T22:16:30Z",
-    "updated_at": "2026-12-05T23:03:02Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Vladar (undisclosed) has been placed on IR retroactive to December 4th."
-  },
-  "148676": {
-    "published_at": "2026-12-05T23:32:05Z",
-    "updated_at": "2026-12-05T23:32:05Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Fox (upper-body) is out vs. Colorado on Saturday."
-  },
-  "148678": {
-    "published_at": "2026-12-05T23:33:50Z",
-    "updated_at": "2026-12-05T23:33:50Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Dowd (lower-body) is out vs. Winnipeg on Saturday and considered day-to-day."
-  },
-  "148680": {
-    "published_at": "2026-12-05T23:34:56Z",
-    "updated_at": "2026-12-05T23:34:56Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pesce (upper-body) left Saturday's game vs. Pittsburgh and did not return."
-  },
-  "148686": {
-    "published_at": "2026-12-05T23:42:23Z",
-    "updated_at": "2026-12-05T23:42:23Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "McKenna (upper-body) is out vs. Carolina on Saturday and is considered day-to-day."
-  },
-  "148687": {
-    "published_at": "2026-12-05T23:48:09Z",
-    "updated_at": "2026-12-05T23:48:09Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Rosen (undisclosed) will return vs. Vegas on Saturday."
-  },
   "148692": {
     "published_at": "2026-12-06T00:31:00Z",
     "updated_at": "2026-12-06T00:31:00Z",
@@ -942,5 +806,125 @@
     "timeline": "",
     "surgery": false,
     "headline": "Musty (upper-body) will remain out week-to-week."
+  },
+  "149090": {
+    "published_at": "2026-12-11T20:32:32Z",
+    "updated_at": "2026-12-11T20:57:33Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kyrou (upper-body) returned to practice in a full-contact jersey on Friday."
+  },
+  "149091": {
+    "published_at": "2026-12-11T20:57:19Z",
+    "updated_at": "2026-12-11T21:08:32Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McKenna (upper-body) has been activated from IR."
+  },
+  "149095": {
+    "published_at": "2026-12-11T21:10:50Z",
+    "updated_at": "2026-12-11T21:15:24Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Maatta (upper-body) has been activated from IR."
+  },
+  "149098": {
+    "published_at": "2026-12-11T22:02:23Z",
+    "updated_at": "2026-12-11T22:08:26Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Thomas (lower-body) is considered day-to-day."
+  },
+  "149110": {
+    "published_at": "2026-12-12T02:37:29Z",
+    "updated_at": "2026-12-12T02:37:29Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Byfield (undisclosed) will not play Friday in San Jose."
+  },
+  "149161": {
+    "published_at": "2026-12-12T19:10:46Z",
+    "updated_at": "2026-12-12T19:10:46Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Perreault (lower body) has resumed skating."
+  },
+  "149163": {
+    "published_at": "2026-12-12T19:25:07Z",
+    "updated_at": "2026-12-12T19:25:07Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hertl (upper body) is expected to play on Saturday."
+  },
+  "149166": {
+    "published_at": "2026-12-12T20:04:03Z",
+    "updated_at": "2026-12-12T20:04:03Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Maatta (upper body) will return to the lineup on Saturday."
+  },
+  "149169": {
+    "published_at": "2026-12-12T20:10:58Z",
+    "updated_at": "2026-12-12T20:10:58Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pettersson (upper body) will be a game-time decision on Saturday."
+  },
+  "149170": {
+    "published_at": "2026-12-12T20:11:34Z",
+    "updated_at": "2026-12-12T20:11:34Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Gallagher (lower body) will be a game-time decision on Saturday."
+  },
+  "149171": {
+    "published_at": "2026-12-12T20:13:33Z",
+    "updated_at": "2026-12-12T20:13:33Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Ehlers (lower body) will be a game-time decision on Sunday."
+  },
+  "149172": {
+    "published_at": "2026-12-12T20:22:30Z",
+    "updated_at": "2026-12-12T20:22:30Z",
+    "status": "Out",
+    "timeline": "10-12 weeks",
+    "surgery": true,
+    "headline": "Trenin (lower body) requires surgery and will miss 10-12 weeks."
+  },
+  "149173": {
+    "published_at": "2026-12-12T20:23:08Z",
+    "updated_at": "2026-12-12T20:23:08Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Brodin (lower body) is expected to return on Tuesday."
+  },
+  "149179": {
+    "published_at": "2026-12-12T23:33:52Z",
+    "updated_at": "2026-12-12T23:33:52Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bertuzzi (undisclosed) will play on Saturday."
+  },
+  "149182": {
+    "published_at": "2026-12-12T23:39:37Z",
+    "updated_at": "2026-12-12T23:39:37Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Norris (illness) will return to the lineup on Saturday."
   }
 }
