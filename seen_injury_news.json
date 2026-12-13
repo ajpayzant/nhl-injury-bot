@@ -1,28 +1,4 @@
 {
-  "148692": {
-    "published_at": "2026-12-06T00:31:00Z",
-    "updated_at": "2026-12-06T00:31:00Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Trenin (lower-body) is out vs. Philadelphia on Saturday."
-  },
-  "148694": {
-    "published_at": "2026-12-06T02:32:41Z",
-    "updated_at": "2026-12-06T02:32:41Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "DeBrusk (lower-body) is out vs. Dallas on Saturday."
-  },
-  "148698": {
-    "published_at": "2026-12-06T02:53:35Z",
-    "updated_at": "2026-12-06T02:53:35Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Korchinski (undisclosed) is expected to be out a while."
-  },
   "148700": {
     "published_at": "2026-12-06T13:54:54Z",
     "updated_at": "2026-12-06T13:54:54Z",
@@ -847,6 +823,38 @@
     "surgery": false,
     "headline": "Byfield (undisclosed) will not play Friday in San Jose."
   },
+  "149149": {
+    "published_at": "2026-12-12T17:46:42Z",
+    "updated_at": "2026-12-12T17:46:42Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Reinbacher (illness) will return to the lineup on Saturday."
+  },
+  "149154": {
+    "published_at": "2026-12-12T18:21:21Z",
+    "updated_at": "2026-12-12T18:21:21Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "MacKinnon (lower body) will not play on Saturday but is practicing and ahead of schedule."
+  },
+  "149155": {
+    "published_at": "2026-12-12T18:25:36Z",
+    "updated_at": "2026-12-12T18:30:48Z",
+    "status": "IR",
+    "timeline": "at least 1 week",
+    "surgery": false,
+    "headline": "Kaprizov (lower body) will not play on Saturday and will miss at least one week on IR."
+  },
+  "149156": {
+    "published_at": "2026-12-12T18:29:14Z",
+    "updated_at": "2026-12-12T18:29:14Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Thomas (lower body) is day-to-day and will not play on Saturday."
+  },
   "149161": {
     "published_at": "2026-12-12T19:10:46Z",
     "updated_at": "2026-12-12T19:10:46Z",
@@ -926,5 +934,21 @@
     "timeline": "",
     "surgery": false,
     "headline": "Norris (illness) will return to the lineup on Saturday."
+  },
+  "149188": {
+    "published_at": "2026-12-13T01:13:50Z",
+    "updated_at": "2026-12-13T01:13:50Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Gustafsson (hand) is expected to return to the lineup on Saturday."
+  },
+  "149193": {
+    "published_at": "2026-12-13T01:41:11Z",
+    "updated_at": "2026-12-13T01:41:11Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Myers (lower body) left Saturday's game and will not return."
   }
 }
