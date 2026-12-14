@@ -1,92 +1,4 @@
 {
-  "148700": {
-    "published_at": "2026-12-06T13:54:54Z",
-    "updated_at": "2026-12-06T13:54:54Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Foegele left Saturday's game with an upper-body injury and is questionable to play Sunday."
-  },
-  "148707": {
-    "published_at": "2026-12-06T15:55:01Z",
-    "updated_at": "2026-12-06T15:55:01Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Korchinski (undisclosed) is not expected to play on Sunday."
-  },
-  "148713": {
-    "published_at": "2026-12-06T17:19:40Z",
-    "updated_at": "2026-12-06T17:19:40Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kane (lower-body) remains day-to-day; will not play on Sunday."
-  },
-  "148714": {
-    "published_at": "2026-12-06T17:20:20Z",
-    "updated_at": "2026-12-06T17:20:20Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pulock (shoulder) was a full participant in Sunday's practice but will not play on Monday."
-  },
-  "148720": {
-    "published_at": "2026-12-06T18:05:17Z",
-    "updated_at": "2026-12-06T18:05:17Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Greene (illness) will not play Sunday vs. the Oilers."
-  },
-  "148721": {
-    "published_at": "2026-12-06T18:06:02Z",
-    "updated_at": "2026-12-06T18:06:02Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Lapierre (undisclosed) will not play Sunday vs. the Sharks."
-  },
-  "148727": {
-    "published_at": "2026-12-06T19:55:19Z",
-    "updated_at": "2026-12-06T19:55:19Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marchment (undisclosed) is listed as a scratch on Sunday."
-  },
-  "148731": {
-    "published_at": "2026-12-06T21:00:49Z",
-    "updated_at": "2026-12-06T21:00:49Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buchnevich (upper-body) will remain out Sunday vs. the Predators."
-  },
-  "148734": {
-    "published_at": "2026-12-06T23:24:30Z",
-    "updated_at": "2026-12-06T23:24:30Z",
-    "status": "Out indefinitely",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Foegele is out indefinitely with a fractured jaw."
-  },
-  "148737": {
-    "published_at": "2026-12-06T23:39:54Z",
-    "updated_at": "2026-12-06T23:39:54Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Demidov (undisclosed) will not play on Sunday; he's considered day-to-day."
-  },
-  "148738": {
-    "published_at": "2026-12-06T23:40:51Z",
-    "updated_at": "2026-12-06T23:40:51Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bolduc (undisclosed) is expected to remain sidelined for another week."
-  },
   "148745": {
     "published_at": "2026-12-07T05:21:12Z",
     "updated_at": "2026-12-07T05:21:12Z",
@@ -950,5 +862,61 @@
     "timeline": "",
     "surgery": false,
     "headline": "Myers (lower body) left Saturday's game and will not return."
+  },
+  "149194": {
+    "published_at": "2026-12-13T02:05:55Z",
+    "updated_at": "2026-12-13T02:05:55Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Tkachuk (upper body) left Saturday's game and will not return."
+  },
+  "149198": {
+    "published_at": "2026-12-13T02:40:45Z",
+    "updated_at": "2026-12-13T02:40:45Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pettersson (upper body) will return to the lineup on Saturday."
+  },
+  "149202": {
+    "published_at": "2026-12-13T05:26:55Z",
+    "updated_at": "2026-12-13T05:26:55Z",
+    "status": "Out",
+    "timeline": "at least 1 week",
+    "surgery": false,
+    "headline": "Myers (lower-body) is expected to be out for at least a week."
+  },
+  "149203": {
+    "published_at": "2026-12-13T06:18:51Z",
+    "updated_at": "2026-12-13T06:18:51Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Nelson (upper-body) left Saturday\u2019s game vs. Washington and did not return."
+  },
+  "149205": {
+    "published_at": "2026-12-13T16:19:19Z",
+    "updated_at": "2026-12-13T16:19:19Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Ehlers (lower-body) will return to the Hurricanes' lineup on Sunday."
+  },
+  "149209": {
+    "published_at": "2026-12-13T16:33:09Z",
+    "updated_at": "2026-12-13T16:33:09Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "The Maple Leafs have placed Oliver Ekman-Larsson (upper-body) on IR."
+  },
+  "149210": {
+    "published_at": "2026-12-13T16:34:07Z",
+    "updated_at": "2026-12-13T16:34:07Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "The Blackhawks have activated Kevin Korchinski (upper-body) from IR."
   }
 }
