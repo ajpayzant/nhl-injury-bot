@@ -1,156 +1,4 @@
 {
-  "148745": {
-    "published_at": "2026-12-07T05:21:12Z",
-    "updated_at": "2026-12-07T05:21:12Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Washe left Sunday's game vs. Winnipeg with a lower-body injury and did not return."
-  },
-  "148762": {
-    "published_at": "2026-12-07T16:09:54Z",
-    "updated_at": "2026-12-07T16:17:51Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Korchinski (upper-body) has been placed on IR retroactive to December 4th."
-  },
-  "148765": {
-    "published_at": "2026-12-07T16:15:58Z",
-    "updated_at": "2026-12-07T16:30:33Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hedman (undisclosed) will return vs. Columbus on Monday."
-  },
-  "148766": {
-    "published_at": "2026-12-07T16:16:52Z",
-    "updated_at": "2026-12-07T16:57:44Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Fox (upper-body) will be a game-time decision vs. New Jersey on Monday."
-  },
-  "148770": {
-    "published_at": "2026-12-07T16:19:50Z",
-    "updated_at": "2026-12-07T16:34:40Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "McKenna (upper-body) returned to practice on Monday."
-  },
-  "148771": {
-    "published_at": "2026-12-07T16:21:46Z",
-    "updated_at": "2026-12-07T16:35:56Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pesce (throat) is out vs. New York on Monday."
-  },
-  "148774": {
-    "published_at": "2026-12-07T16:35:42Z",
-    "updated_at": "2026-12-07T16:40:38Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "O'Reilly (undisclosed) is hopeful to resume skating on Wednesday."
-  },
-  "148775": {
-    "published_at": "2026-12-07T16:37:19Z",
-    "updated_at": "2026-12-07T16:41:53Z",
-    "status": "Out",
-    "timeline": "3-4 weeks",
-    "surgery": false,
-    "headline": "Vladar (lower-body) is out for the next 3-4 weeks."
-  },
-  "148776": {
-    "published_at": "2026-12-07T16:39:55Z",
-    "updated_at": "2026-12-07T16:42:32Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cernak (illness) is hopeful to return vs. Boston on Thursday."
-  },
-  "148777": {
-    "published_at": "2026-12-07T16:46:19Z",
-    "updated_at": "2026-12-07T17:01:21Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pastrnak (maintenance) missed practice on Monday but is expected to play vs. Florida on Tuesday."
-  },
-  "148782": {
-    "published_at": "2026-12-07T16:54:19Z",
-    "updated_at": "2026-12-07T17:40:26Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "McCabe (maintenance) missed practice on Monday."
-  },
-  "148783": {
-    "published_at": "2026-12-07T16:54:41Z",
-    "updated_at": "2026-12-07T17:41:31Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ekman-Larsson (maintenance) missed practice on Monday."
-  },
-  "148789": {
-    "published_at": "2026-12-07T17:18:23Z",
-    "updated_at": "2026-12-07T17:46:30Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Wallinder (upper-body) is cleared to return vs. New Jersey on Wednesday."
-  },
-  "148791": {
-    "published_at": "2026-12-07T17:36:22Z",
-    "updated_at": "2026-12-07T19:00:15Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Garland (upper-body) will return to the Blue Jackets lineup vs. Tampa Bay on Monday."
-  },
-  "148793": {
-    "published_at": "2026-12-07T18:02:17Z",
-    "updated_at": "2026-12-07T18:24:36Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kane (lower-body) will not travel on Chicago's upcoming road trip."
-  },
-  "148796": {
-    "published_at": "2026-12-07T18:23:05Z",
-    "updated_at": "2026-12-07T18:25:23Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Greene (illness) will travel on Chicago's upcoming road trip."
-  },
-  "148797": {
-    "published_at": "2026-12-07T18:34:13Z",
-    "updated_at": "2026-12-07T18:42:10Z",
-    "status": "Month-to-month",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Faksa (lower-body) is considered month-to-month."
-  },
-  "148800": {
-    "published_at": "2026-12-07T19:16:31Z",
-    "updated_at": "2026-12-07T19:27:25Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hanifin (undisclosed) is expected to return vs. Montreal on Tuesday."
-  },
-  "148802": {
-    "published_at": "2026-12-07T20:31:36Z",
-    "updated_at": "2026-12-07T20:51:28Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": true,
-    "headline": "Sandin (ACL surgery) will return and make his season debut in Vancouver on Monday."
-  },
   "148805": {
     "published_at": "2026-12-07T23:39:33Z",
     "updated_at": "2026-12-07T23:39:33Z",
@@ -918,5 +766,53 @@
     "timeline": "",
     "surgery": false,
     "headline": "The Blackhawks have activated Kevin Korchinski (upper-body) from IR."
+  },
+  "149216": {
+    "published_at": "2026-12-13T16:52:55Z",
+    "updated_at": "2026-12-13T16:52:55Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Tkachuk (upper-body) is considered day-to-day with the injury he suffered Saturday in Detroit."
+  },
+  "149218": {
+    "published_at": "2026-12-13T16:59:13Z",
+    "updated_at": "2026-12-13T16:59:13Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Lindholm (undisclosed) will not play on Sunday."
+  },
+  "149225": {
+    "published_at": "2026-12-13T21:05:56Z",
+    "updated_at": "2026-12-13T21:05:56Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Konecny missed Sunday's practice due to illness and will be a game-time decision on Monday."
+  },
+  "149226": {
+    "published_at": "2026-12-13T21:06:15Z",
+    "updated_at": "2026-12-13T21:06:15Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "York missed Sunday's practice due to an undisclosed injury and will be a game-time decision on Monday."
+  },
+  "149227": {
+    "published_at": "2026-12-13T21:07:30Z",
+    "updated_at": "2026-12-13T21:07:30Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pulock (shoulder) will not travel on the Islanders' three-game road trip."
+  },
+  "149238": {
+    "published_at": "2026-12-13T23:45:53Z",
+    "updated_at": "2026-12-13T23:45:53Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Thomas (lower-body) is expected to play Sunday vs. the Lightning."
   }
 }
