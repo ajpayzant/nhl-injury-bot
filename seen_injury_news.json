@@ -1,108 +1,4 @@
 {
-  "148860": {
-    "published_at": "2026-12-08T18:40:30Z",
-    "updated_at": "2026-12-08T19:01:14Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Schmaltz (lower-body) returned to practice in a full contact jersey on Tuesday."
-  },
-  "148861": {
-    "published_at": "2026-12-08T18:53:53Z",
-    "updated_at": "2026-12-08T19:02:06Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Tolvanen (lower-body) has been placed on IR."
-  },
-  "148862": {
-    "published_at": "2026-12-08T18:55:24Z",
-    "updated_at": "2026-12-08T19:03:04Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Trenin (lower-body) was placed on IR on Tuesday."
-  },
-  "148867": {
-    "published_at": "2026-12-08T19:48:45Z",
-    "updated_at": "2026-12-08T19:54:51Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marchment (undisclosed) will remain out on Tuesday and is questionable to return vs. Los Angeles on Wednesday."
-  },
-  "148874": {
-    "published_at": "2026-12-08T21:04:26Z",
-    "updated_at": "2026-12-08T21:09:44Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "McMann (upper-body) has been activated from IR."
-  },
-  "148876": {
-    "published_at": "2026-12-08T21:48:14Z",
-    "updated_at": "2026-12-08T22:15:16Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Svechnikov (lower-body) will return vs. New York on Tuesday."
-  },
-  "148881": {
-    "published_at": "2026-12-08T23:34:05Z",
-    "updated_at": "2026-12-08T23:34:05Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Iafallo (undisclosed) will not play Tuesday vs. the Flyers."
-  },
-  "148882": {
-    "published_at": "2026-12-08T23:34:24Z",
-    "updated_at": "2026-12-08T23:34:24Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Martone (illness) will not play Tuesday in Winnipeg."
-  },
-  "148883": {
-    "published_at": "2026-12-08T23:34:46Z",
-    "updated_at": "2026-12-08T23:34:46Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Demidov (undisclosed) will remain out Tuesday vs. the Golden Knights."
-  },
-  "148884": {
-    "published_at": "2026-12-08T23:35:17Z",
-    "updated_at": "2026-12-08T23:35:17Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Guhle (upper-body) will return to the Canadiens lineup on Tuesday."
-  },
-  "148885": {
-    "published_at": "2026-12-09T00:02:47Z",
-    "updated_at": "2026-12-09T00:02:47Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Washe suffered a leg laceration and a hamstring injury and will be out of the lineup on a week-to-week basis."
-  },
-  "148897": {
-    "published_at": "2026-12-09T00:32:00Z",
-    "updated_at": "2026-12-09T00:32:00Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bourque (upper-body) will not play Tuesday and is considered day-to-day."
-  },
-  "148901": {
-    "published_at": "2026-12-09T04:24:49Z",
-    "updated_at": "2026-12-09T15:31:49Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Samoskevich left Tuesday\u2019s game vs. San Jose with an upper-body injury and will not return."
-  },
   "148904": {
     "published_at": "2026-12-09T15:33:02Z",
     "updated_at": "2026-12-09T15:38:47Z",
@@ -902,5 +798,141 @@
     "timeline": "",
     "surgery": false,
     "headline": "Gallagher (lower-body) has been activated off IR."
+  },
+  "149286": {
+    "published_at": "2026-12-15T12:37:59Z",
+    "updated_at": "2026-12-15T12:37:59Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Byfield (lower-body) was a full participant in Monday's practice and could return to the Kings' lineup on Tuesday."
+  },
+  "149297": {
+    "published_at": "2026-12-15T16:00:16Z",
+    "updated_at": "2026-12-15T16:37:24Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cirelli (undisclosed) will be a game-time decision in Pittsburgh on Tuesday."
+  },
+  "149298": {
+    "published_at": "2026-12-15T16:01:05Z",
+    "updated_at": "2026-12-15T16:38:28Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "O'Reilly (lower-body) will be a game-time decision vs. Pittsburgh on Tuesday."
+  },
+  "149300": {
+    "published_at": "2026-12-15T16:10:02Z",
+    "updated_at": "2026-12-15T16:40:07Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bratt (upper-body) will return vs. New York on Tuesday."
+  },
+  "149303": {
+    "published_at": "2026-12-15T16:23:30Z",
+    "updated_at": "2026-12-15T16:41:30Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Lindholm (undisclosed) is out week-to-week."
+  },
+  "149305": {
+    "published_at": "2026-12-15T16:28:26Z",
+    "updated_at": "2026-12-15T16:43:40Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pastrnak (lower-body) is considered day-to-day."
+  },
+  "149308": {
+    "published_at": "2026-12-15T16:36:58Z",
+    "updated_at": "2026-12-15T16:48:58Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Huberdeau (hip/lower-body) will make his season debut in Buffalo on Tuesday."
+  },
+  "149309": {
+    "published_at": "2026-12-15T16:37:24Z",
+    "updated_at": "2026-12-15T16:50:01Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Struble (undisclosed) will be a game-time decision vs. Seattle on Tuesday."
+  },
+  "149311": {
+    "published_at": "2026-12-15T16:39:00Z",
+    "updated_at": "2026-12-15T16:53:27Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Rodrigues (lower-body) will return vs. New York on Tuesday."
+  },
+  "149319": {
+    "published_at": "2026-12-15T17:11:08Z",
+    "updated_at": "2026-12-15T17:23:55Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Byfield (lower-body) is expected to return in Detroit on Tuesday."
+  },
+  "149324": {
+    "published_at": "2026-12-15T17:19:59Z",
+    "updated_at": "2026-12-15T17:28:22Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Thomas (lower-body) is out vs. Winnipeg and considered day-to-day."
+  },
+  "149325": {
+    "published_at": "2026-12-15T17:20:51Z",
+    "updated_at": "2026-12-15T17:29:00Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Glass (lower-body) is close to returning to New Jersey's lineup."
+  },
+  "149328": {
+    "published_at": "2026-12-15T17:42:16Z",
+    "updated_at": "2026-12-15T18:07:02Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Myers (lower-body) is out vs. Washington and considered day-to-day."
+  },
+  "149332": {
+    "published_at": "2026-12-15T17:48:41Z",
+    "updated_at": "2026-12-15T18:24:42Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kucherov (upper-body) did not travel with the team to Pittsburgh on Tuesday."
+  },
+  "149337": {
+    "published_at": "2026-12-15T18:03:54Z",
+    "updated_at": "2026-12-15T18:30:28Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Ekman-Larsson (upper-body) will return in Minnesota on Tuesday."
+  },
+  "149338": {
+    "published_at": "2026-12-15T18:06:54Z",
+    "updated_at": "2026-12-15T18:31:11Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Iafallo (lower-body) is expected to return in St. Louis on Tuesday."
+  },
+  "149341": {
+    "published_at": "2026-12-15T18:45:10Z",
+    "updated_at": "2026-12-15T18:54:42Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kyrou (upper-body) will remain out vs. Dallas on Tuesday."
   }
 }
