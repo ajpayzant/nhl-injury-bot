@@ -1,76 +1,4 @@
 {
-  "148904": {
-    "published_at": "2026-12-09T15:33:02Z",
-    "updated_at": "2026-12-09T15:38:47Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Carrier (undisclosed) left Tuesday's game vs. New York and did not return."
-  },
-  "148905": {
-    "published_at": "2026-12-09T15:50:48Z",
-    "updated_at": "2026-12-09T16:16:26Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pelech (personal) missed practice on Wednesday."
-  },
-  "148909": {
-    "published_at": "2026-12-09T15:56:49Z",
-    "updated_at": "2026-12-09T16:29:17Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Wedgewood (lower-body) is considered day-to-day."
-  },
-  "148910": {
-    "published_at": "2026-12-09T16:02:55Z",
-    "updated_at": "2026-12-09T16:30:32Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pitlick has been reassigned to Iowa (AHL)."
-  },
-  "148915": {
-    "published_at": "2026-12-09T16:32:13Z",
-    "updated_at": "2026-12-09T16:48:21Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Glass will be out week-to-week with a lower-body injury."
-  },
-  "148918": {
-    "published_at": "2026-12-09T16:44:44Z",
-    "updated_at": "2026-12-09T16:53:36Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Rodrigues (illness) will be out vs. Detroit on Wednesday."
-  },
-  "148921": {
-    "published_at": "2026-12-09T17:30:10Z",
-    "updated_at": "2026-12-09T17:50:33Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cernak (illness) will return vs. Boston on Thursday."
-  },
-  "148922": {
-    "published_at": "2026-12-09T17:31:54Z",
-    "updated_at": "2026-12-09T17:52:12Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Blankenburg (undisclosed) will return vs. Dallas on Wednesday."
-  },
-  "148923": {
-    "published_at": "2026-12-09T17:39:23Z",
-    "updated_at": "2026-12-09T17:52:35Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Norris (illness) has a chance to return vs. Edmonton on Thursday."
-  },
   "148926": {
     "published_at": "2026-12-09T18:43:47Z",
     "updated_at": "2026-12-09T18:55:40Z",
@@ -934,5 +862,61 @@
     "timeline": "",
     "surgery": false,
     "headline": "Kyrou (upper-body) will remain out vs. Dallas on Tuesday."
+  },
+  "149346": {
+    "published_at": "2026-12-15T19:57:40Z",
+    "updated_at": "2026-12-15T20:07:57Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "MacKinnon (lower-body) has a good chance to return for the Winter Classic on December 31st."
+  },
+  "149348": {
+    "published_at": "2026-12-15T20:59:33Z",
+    "updated_at": "2026-12-15T21:54:37Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Toffoli (illness) is expected to return vs. Vegas on Wednesday."
+  },
+  "149349": {
+    "published_at": "2026-12-15T21:01:43Z",
+    "updated_at": "2026-12-15T21:55:13Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chernyshov (upper-body) will not return vs. Vegas on Wednesday."
+  },
+  "149351": {
+    "published_at": "2026-12-15T22:20:56Z",
+    "updated_at": "2026-12-15T22:20:56Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Gibson is day-to-day with an undisclosed injury."
+  },
+  "149367": {
+    "published_at": "2026-12-16T01:27:43Z",
+    "updated_at": "2026-12-16T01:27:43Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vasilevskiy left Tuesday's game with a lower-body injury and will not return."
+  },
+  "149371": {
+    "published_at": "2026-12-16T06:01:22Z",
+    "updated_at": "2026-12-16T06:01:22Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vasilevskiy (illness) left Tuesday\u2019s game vs. Pittsburgh and did not return."
+  },
+  "149372": {
+    "published_at": "2026-12-16T06:03:15Z",
+    "updated_at": "2026-12-16T16:46:38Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Huberdeau (upper-body) left Tuesday\u2019s game vs. Buffalo for precautionary reasons."
   }
 }
