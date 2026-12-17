@@ -1,12 +1,4 @@
 {
-  "148941": {
-    "published_at": "2026-12-10T02:22:51Z",
-    "updated_at": "2026-12-10T02:22:51Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marchment (lower-body) returns to the Sharks lineup on Wednesday."
-  },
   "149008": {
     "published_at": "2026-12-10T18:18:21Z",
     "updated_at": "2026-12-10T18:31:32Z",
@@ -870,5 +862,53 @@
     "timeline": "",
     "surgery": false,
     "headline": "Huberdeau (upper-body) left Tuesday\u2019s game vs. Buffalo for precautionary reasons."
+  },
+  "149373": {
+    "published_at": "2026-12-16T15:08:41Z",
+    "updated_at": "2026-12-16T15:38:51Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Byram (upper-body) has a high chance to return vs. Ottawa in Germany on Friday."
+  },
+  "149378": {
+    "published_at": "2026-12-16T16:23:53Z",
+    "updated_at": "2026-12-16T16:51:30Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vladar (lower-body) has a chance to return before Christmas."
+  },
+  "149379": {
+    "published_at": "2026-12-16T16:24:39Z",
+    "updated_at": "2026-12-16T16:52:31Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Martone (illness) will be a game-time decision vs. New York on Wednesday."
+  },
+  "149382": {
+    "published_at": "2026-12-16T16:41:47Z",
+    "updated_at": "2026-12-16T17:06:53Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chinakhov is week-to-week with a lower-body injury."
+  },
+  "149387": {
+    "published_at": "2026-12-16T18:01:22Z",
+    "updated_at": "2026-12-16T18:38:20Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Toffoli (illness) will play vs. Vegas on Wednesday."
+  },
+  "149391": {
+    "published_at": "2026-12-16T18:08:45Z",
+    "updated_at": "2026-12-16T18:53:32Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Huberdeau (upper-body) is considered day-to-day."
   }
 }
