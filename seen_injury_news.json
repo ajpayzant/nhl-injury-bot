@@ -950,5 +950,69 @@
     "timeline": "",
     "surgery": false,
     "headline": "Sergachev (lower-body) will be a game-time decision vs. Carolina on Thursday."
+  },
+  "149473": {
+    "published_at": "2026-12-17T20:03:51Z",
+    "updated_at": "2026-12-17T20:06:08Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pastrnak (lower-body) has been activated from IR."
+  },
+  "149475": {
+    "published_at": "2026-12-17T20:53:39Z",
+    "updated_at": "2026-12-17T21:16:39Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Frederic (undisclosed) has been placed on IR."
+  },
+  "149476": {
+    "published_at": "2026-12-17T21:10:10Z",
+    "updated_at": "2026-12-17T21:17:58Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Malott (lower-body) has been placed on IR."
+  },
+  "149479": {
+    "published_at": "2026-12-17T22:59:56Z",
+    "updated_at": "2026-12-17T23:27:41Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Thomas (lower-body) will be a game-time decision in Boston on Thursday."
+  },
+  "149482": {
+    "published_at": "2026-12-17T23:34:12Z",
+    "updated_at": "2026-12-17T23:34:12Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pastrnak (lower-body) is on the ice for warmups and is expected to play Thursday."
+  },
+  "149483": {
+    "published_at": "2026-12-17T23:35:22Z",
+    "updated_at": "2026-12-17T23:35:22Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kucherov (upper-body) is on the ice for warmups and expected to play on Thursday."
+  },
+  "149487": {
+    "published_at": "2026-12-18T00:08:15Z",
+    "updated_at": "2026-12-18T00:08:15Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Thomas (lower-body) is officially active for Thursday's game."
+  },
+  "149491": {
+    "published_at": "2026-12-18T00:22:10Z",
+    "updated_at": "2026-12-18T00:22:10Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Sergachev (lower-body) has been activated from IR and is expected to play on Thursday."
   }
 }
