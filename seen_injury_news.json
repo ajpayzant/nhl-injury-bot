@@ -1,52 +1,4 @@
 {
-  "149028": {
-    "published_at": "2026-12-10T23:34:21Z",
-    "updated_at": "2026-12-10T23:34:21Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kozak (undisclosed) will return vs. Edmonton on Thursday."
-  },
-  "149031": {
-    "published_at": "2026-12-10T23:42:29Z",
-    "updated_at": "2026-12-10T23:42:29Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Robertson (lower-body) will return in Florida on Thursday."
-  },
-  "149036": {
-    "published_at": "2026-12-11T00:37:23Z",
-    "updated_at": "2026-12-11T00:37:23Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Schmaltz (lower-body) has been activated from IR and is expected to play on Thursday."
-  },
-  "149037": {
-    "published_at": "2026-12-11T00:37:43Z",
-    "updated_at": "2026-12-11T00:37:43Z",
-    "status": "Activated",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Marino (upper-body) has been activated from IR and is expected to play on Thursday."
-  },
-  "149041": {
-    "published_at": "2026-12-11T01:42:32Z",
-    "updated_at": "2026-12-11T01:42:32Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Yamamoto (undisclosed) will return to the Mammoth lineup on Thursday."
-  },
-  "149048": {
-    "published_at": "2026-12-11T04:29:43Z",
-    "updated_at": "2026-12-11T15:45:21Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Thomas left Thursday\u2019s game vs. Utah with a lower-body injury and will not return."
-  },
   "149051": {
     "published_at": "2026-12-11T15:21:11Z",
     "updated_at": "2026-12-11T15:50:14Z",
@@ -902,5 +854,101 @@
     "timeline": "",
     "surgery": false,
     "headline": "Pettersson (F) left Wednesday's game after a collision with Paul Cotter and will not return."
+  },
+  "149433": {
+    "published_at": "2026-12-17T15:54:54Z",
+    "updated_at": "2026-12-17T16:01:39Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kucherov (upper-body) is a game-time decision vs. Calgary on Thursday."
+  },
+  "149434": {
+    "published_at": "2026-12-17T15:55:56Z",
+    "updated_at": "2026-12-17T16:02:51Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vaasilevskiy (undisclosed) is out vs. Calgary on Thursday."
+  },
+  "149437": {
+    "published_at": "2026-12-17T16:06:20Z",
+    "updated_at": "2026-12-17T16:06:20Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hagel (lower-body) will remain out vs. Calgary on Thursday."
+  },
+  "149440": {
+    "published_at": "2026-12-17T16:15:31Z",
+    "updated_at": "2026-12-17T16:15:31Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Lizotte (undisclosed) will be out vs. Los Angeles on Thursday."
+  },
+  "149446": {
+    "published_at": "2026-12-17T16:23:52Z",
+    "updated_at": "2026-12-17T17:58:13Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pastrnak (lower body) will be a game-time decision on Thursday."
+  },
+  "149448": {
+    "published_at": "2026-12-17T16:31:50Z",
+    "updated_at": "2026-12-17T18:04:06Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kyrou (upper body) will return on Thursday."
+  },
+  "149449": {
+    "published_at": "2026-12-17T16:32:29Z",
+    "updated_at": "2026-12-17T18:05:36Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Jenner (upper body) will be out week-to-week."
+  },
+  "149453": {
+    "published_at": "2026-12-17T17:04:41Z",
+    "updated_at": "2026-12-17T19:09:41Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Huberdeau (upper body) will play on Thursday."
+  },
+  "149454": {
+    "published_at": "2026-12-17T17:15:37Z",
+    "updated_at": "2026-12-17T17:15:37Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kreider (lower body) practiced on Thursday and will travel on the upcoming road trip."
+  },
+  "149460": {
+    "published_at": "2026-12-17T17:47:52Z",
+    "updated_at": "2026-12-17T18:10:59Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Demidov (undisclosed) will travel on Montreal's upcoming three game road trip."
+  },
+  "149461": {
+    "published_at": "2026-12-17T17:48:26Z",
+    "updated_at": "2026-12-17T17:55:13Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Guhle (upper-body) will travel with Montreal on their upcoming three-game road trip."
+  },
+  "149469": {
+    "published_at": "2026-12-17T18:32:53Z",
+    "updated_at": "2026-12-17T19:04:16Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Sergachev (lower-body) will be a game-time decision vs. Carolina on Thursday."
   }
 }
