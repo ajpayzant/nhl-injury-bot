@@ -1,100 +1,4 @@
 {
-  "149149": {
-    "published_at": "2026-12-12T17:46:42Z",
-    "updated_at": "2026-12-12T17:46:42Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Reinbacher (illness) will return to the lineup on Saturday."
-  },
-  "149154": {
-    "published_at": "2026-12-12T18:21:21Z",
-    "updated_at": "2026-12-12T18:21:21Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "MacKinnon (lower body) will not play on Saturday but is practicing and ahead of schedule."
-  },
-  "149155": {
-    "published_at": "2026-12-12T18:25:36Z",
-    "updated_at": "2026-12-12T18:30:48Z",
-    "status": "IR",
-    "timeline": "at least 1 week",
-    "surgery": false,
-    "headline": "Kaprizov (lower body) will not play on Saturday and will miss at least one week on IR."
-  },
-  "149156": {
-    "published_at": "2026-12-12T18:29:14Z",
-    "updated_at": "2026-12-12T18:29:14Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Thomas (lower body) is day-to-day and will not play on Saturday."
-  },
-  "149161": {
-    "published_at": "2026-12-12T19:10:46Z",
-    "updated_at": "2026-12-12T19:10:46Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Perreault (lower body) has resumed skating."
-  },
-  "149163": {
-    "published_at": "2026-12-12T19:25:07Z",
-    "updated_at": "2026-12-12T19:25:07Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hertl (upper body) is expected to play on Saturday."
-  },
-  "149166": {
-    "published_at": "2026-12-12T20:04:03Z",
-    "updated_at": "2026-12-12T20:04:03Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Maatta (upper body) will return to the lineup on Saturday."
-  },
-  "149169": {
-    "published_at": "2026-12-12T20:10:58Z",
-    "updated_at": "2026-12-12T20:10:58Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (upper body) will be a game-time decision on Saturday."
-  },
-  "149170": {
-    "published_at": "2026-12-12T20:11:34Z",
-    "updated_at": "2026-12-12T20:11:34Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Gallagher (lower body) will be a game-time decision on Saturday."
-  },
-  "149171": {
-    "published_at": "2026-12-12T20:13:33Z",
-    "updated_at": "2026-12-12T20:13:33Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Ehlers (lower body) will be a game-time decision on Sunday."
-  },
-  "149172": {
-    "published_at": "2026-12-12T20:22:30Z",
-    "updated_at": "2026-12-12T20:22:30Z",
-    "status": "Out",
-    "timeline": "10-12 weeks",
-    "surgery": true,
-    "headline": "Trenin (lower body) requires surgery and will miss 10-12 weeks."
-  },
-  "149173": {
-    "published_at": "2026-12-12T20:23:08Z",
-    "updated_at": "2026-12-12T20:23:08Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Brodin (lower body) is expected to return on Tuesday."
-  },
   "149179": {
     "published_at": "2026-12-12T23:33:52Z",
     "updated_at": "2026-12-12T23:33:52Z",
@@ -807,6 +711,22 @@
     "surgery": false,
     "headline": "Sergachev (lower-body) has been activated from IR and is expected to play on Thursday."
   },
+  "149515": {
+    "published_at": "2026-12-18T17:27:20Z",
+    "updated_at": "2026-12-18T17:27:24Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McAvoy (undisclosed) will be a game-time decision in New Jersey on Saturday."
+  },
+  "149516": {
+    "published_at": "2026-12-18T17:27:47Z",
+    "updated_at": "2026-12-18T19:34:16Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Borgen (undisclosed) is out vs. New Jersey on Saturday."
+  },
   "149520": {
     "published_at": "2026-12-18T17:36:16Z",
     "updated_at": "2026-12-18T19:41:03Z",
@@ -950,5 +870,45 @@
     "timeline": "",
     "surgery": false,
     "headline": "Zucker (upper-body) left Friday\u2019s game vs. Montreal and did not return."
+  },
+  "149572": {
+    "published_at": "2026-12-19T06:21:37Z",
+    "updated_at": "2026-12-19T06:21:37Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Horvat (lower-body) left Fridays game vs. Vegas and did not return."
+  },
+  "149573": {
+    "published_at": "2026-12-19T06:23:50Z",
+    "updated_at": "2026-12-19T06:23:50Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chaffee (lower-body) left Fridays game vs. Vegas and did not return."
+  },
+  "149617": {
+    "published_at": "2026-12-19T18:13:42Z",
+    "updated_at": "2026-12-19T18:13:42Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dorofeyev (lower body) will be a game-time decision on Sunday."
+  },
+  "149618": {
+    "published_at": "2026-12-19T18:14:29Z",
+    "updated_at": "2026-12-19T18:14:29Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Durzi (lower body) will be a game-time decision on Sunday."
+  },
+  "149624": {
+    "published_at": "2026-12-19T20:02:31Z",
+    "updated_at": "2026-12-19T20:02:31Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cooley (lower body) will not play on Saturday."
   }
 }
