@@ -1,36 +1,4 @@
 {
-  "149194": {
-    "published_at": "2026-12-13T02:05:55Z",
-    "updated_at": "2026-12-13T02:05:55Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Tkachuk (upper body) left Saturday's game and will not return."
-  },
-  "149198": {
-    "published_at": "2026-12-13T02:40:45Z",
-    "updated_at": "2026-12-13T02:40:45Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (upper body) will return to the lineup on Saturday."
-  },
-  "149202": {
-    "published_at": "2026-12-13T05:26:55Z",
-    "updated_at": "2026-12-13T05:26:55Z",
-    "status": "Out",
-    "timeline": "at least 1 week",
-    "surgery": false,
-    "headline": "Myers (lower-body) is expected to be out for at least a week."
-  },
-  "149203": {
-    "published_at": "2026-12-13T06:18:51Z",
-    "updated_at": "2026-12-13T06:18:51Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Nelson (upper-body) left Saturday\u2019s game vs. Washington and did not return."
-  },
   "149205": {
     "published_at": "2026-12-13T16:19:19Z",
     "updated_at": "2026-12-13T16:19:19Z",
@@ -854,6 +822,118 @@
     "timeline": "",
     "surgery": false,
     "headline": "Chaffee (lower-body) left Fridays game vs. Vegas and did not return."
+  },
+  "149577": {
+    "published_at": "2026-12-19T15:18:43Z",
+    "updated_at": "2026-12-19T15:18:43Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pesce (throat) is expected to miss the rest of December."
+  },
+  "149578": {
+    "published_at": "2026-12-19T15:19:11Z",
+    "updated_at": "2026-12-19T15:19:11Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kovacevic (ankle) is expected to miss the rest of December."
+  },
+  "149579": {
+    "published_at": "2026-12-19T15:19:38Z",
+    "updated_at": "2026-12-19T15:19:38Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Rifai is considered week-to-week with a lower-body injury."
+  },
+  "149584": {
+    "published_at": "2026-12-19T15:36:56Z",
+    "updated_at": "2026-12-19T15:36:56Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Tkachuk (upper-body) will take warmups on Saturday and should play vs. the Flames."
+  },
+  "149585": {
+    "published_at": "2026-12-19T15:37:24Z",
+    "updated_at": "2026-12-19T15:37:24Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Marchand (undisclosed) will take warmups on Saturday and should play vs. the Flames."
+  },
+  "149596": {
+    "published_at": "2026-12-19T16:54:48Z",
+    "updated_at": "2026-12-19T16:54:48Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "McAvoy (undisclosed) will play Saturday in New Jersey."
+  },
+  "149597": {
+    "published_at": "2026-12-19T16:55:30Z",
+    "updated_at": "2026-12-19T16:55:30Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Gourde (undisclosed) will not play on Saturday."
+  },
+  "149598": {
+    "published_at": "2026-12-19T16:56:06Z",
+    "updated_at": "2026-12-19T22:16:41Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vasilevskiy (undisclosed) will remain sidelined on Saturday and is day-to-day."
+  },
+  "149599": {
+    "published_at": "2026-12-19T16:56:32Z",
+    "updated_at": "2026-12-19T16:56:32Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hagel (lower-body) will remain out for Saturdays game in Toronto."
+  },
+  "149602": {
+    "published_at": "2026-12-19T17:05:37Z",
+    "updated_at": "2026-12-19T17:05:37Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Perreault (lower body) has been activated from IR."
+  },
+  "149605": {
+    "published_at": "2026-12-19T17:16:46Z",
+    "updated_at": "2026-12-19T18:02:11Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Seguin (lower body) will not play on Saturday and has been placed on IR."
+  },
+  "149607": {
+    "published_at": "2026-12-19T17:24:13Z",
+    "updated_at": "2026-12-19T17:24:13Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bichsel (lower body) is hopeful to return on Tuesday vs. Calgary."
+  },
+  "149610": {
+    "published_at": "2026-12-19T17:37:33Z",
+    "updated_at": "2026-12-19T17:37:59Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kaprizov (lower body) has been activated from IR and is expected to play on Saturday."
+  },
+  "149616": {
+    "published_at": "2026-12-19T18:13:11Z",
+    "updated_at": "2026-12-19T18:13:11Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Perreault (lower body) will be a game-time decision on Sunday."
   },
   "149617": {
     "published_at": "2026-12-19T18:13:42Z",
