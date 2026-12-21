@@ -1,12 +1,4 @@
 {
-  "149243": {
-    "published_at": "2026-12-14T15:40:41Z",
-    "updated_at": "2026-12-14T16:03:26Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Martone (illness) will be a game-time decision vs. Florida on Monday."
-  },
   "149246": {
     "published_at": "2026-12-14T16:03:44Z",
     "updated_at": "2026-12-14T16:12:25Z",
@@ -935,6 +927,78 @@
     "surgery": false,
     "headline": "Askarov (upper-body) has been placed on IR."
   },
+  "149667": {
+    "published_at": "2026-12-20T21:06:53Z",
+    "updated_at": "2026-12-20T21:06:53Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "MacKinnon (lower-body) has been activated off IR."
+  },
+  "149671": {
+    "published_at": "2026-12-20T21:32:07Z",
+    "updated_at": "2026-12-20T21:58:43Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Daws (undisclosed) is out vs. Dallas on Sunday."
+  },
+  "149672": {
+    "published_at": "2026-12-20T21:34:50Z",
+    "updated_at": "2026-12-20T21:34:50Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Glass (lower-body) has been activated off IR."
+  },
+  "149681": {
+    "published_at": "2026-12-20T21:47:30Z",
+    "updated_at": "2026-12-20T21:47:30Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chiarot (undisclosed) is out vs. Tampa Bay on Sunday."
+  },
+  "149682": {
+    "published_at": "2026-12-20T21:51:44Z",
+    "updated_at": "2026-12-20T21:51:44Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "MacKinnon (lower-body) is expected to return vs. Seattle on Sunday."
+  },
+  "149683": {
+    "published_at": "2026-12-20T21:54:17Z",
+    "updated_at": "2026-12-20T21:54:17Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Glass (lower-body) will return vs. Nashville on Sunday."
+  },
+  "149684": {
+    "published_at": "2026-12-20T21:57:11Z",
+    "updated_at": "2026-12-20T21:57:11Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bichsel (lower-body) will return vs. Winnipeg on Sunday."
+  },
+  "149688": {
+    "published_at": "2026-12-20T22:41:06Z",
+    "updated_at": "2026-12-20T22:41:06Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Horvat (lower-body) is out vs. New York on Sunday."
+  },
+  "149689": {
+    "published_at": "2026-12-20T22:41:39Z",
+    "updated_at": "2026-12-20T22:41:39Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chaffee (lower-body) is out vs. New York on Sunday."
+  },
   "149693": {
     "published_at": "2026-12-20T23:36:40Z",
     "updated_at": "2026-12-20T23:36:40Z",
@@ -982,5 +1046,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "MacKinnon (lower-body) will return vs. Seattle on Sunday."
+  },
+  "149703": {
+    "published_at": "2026-12-21T03:40:57Z",
+    "updated_at": "2026-12-21T03:40:57Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Sorokin (undisclosed) left Sunday's game vs. New York and did not return."
   }
 }
