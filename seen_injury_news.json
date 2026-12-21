@@ -1,12 +1,4 @@
 {
-  "149238": {
-    "published_at": "2026-12-13T23:45:53Z",
-    "updated_at": "2026-12-13T23:45:53Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Thomas (lower-body) is expected to play Sunday vs. the Lightning."
-  },
   "149243": {
     "published_at": "2026-12-14T15:40:41Z",
     "updated_at": "2026-12-14T16:03:26Z",
@@ -918,5 +910,53 @@
     "timeline": "",
     "surgery": false,
     "headline": "Buchnevich (lower body) will not play on Saturday."
+  },
+  "149693": {
+    "published_at": "2026-12-20T23:36:40Z",
+    "updated_at": "2026-12-20T23:36:40Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Perreault (lower-body) will return vs. New York on Sunday."
+  },
+  "149694": {
+    "published_at": "2026-12-20T23:37:09Z",
+    "updated_at": "2026-12-20T23:37:09Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Dorofeyev (lower-body) will return vs. New York on Sunday."
+  },
+  "149695": {
+    "published_at": "2026-12-20T23:39:31Z",
+    "updated_at": "2026-12-20T23:39:31Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Durzi (lower-body) will return vs. New York on Sunday."
+  },
+  "149696": {
+    "published_at": "2026-12-20T23:44:24Z",
+    "updated_at": "2026-12-20T23:44:24Z",
+    "status": "Out",
+    "timeline": "4-6 weeks",
+    "surgery": false,
+    "headline": "Horvat (lower-body) is out for the next 4-6 weeks."
+  },
+  "149697": {
+    "published_at": "2026-12-20T23:44:49Z",
+    "updated_at": "2026-12-20T23:44:49Z",
+    "status": "Out",
+    "timeline": "1-2 weeks",
+    "surgery": false,
+    "headline": "Chaffee is out for 1-2 weeks with a lower-body injury."
+  },
+  "149701": {
+    "published_at": "2026-12-21T00:31:11Z",
+    "updated_at": "2026-12-21T00:31:11Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "MacKinnon (lower-body) will return vs. Seattle on Sunday."
   }
 }
