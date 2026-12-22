@@ -982,5 +982,93 @@
     "timeline": "",
     "surgery": false,
     "headline": "Poehling (upper-body) left Sunday's game vs. Edmonton and did not return."
+  },
+  "149718": {
+    "published_at": "2026-12-21T16:50:47Z",
+    "updated_at": "2026-12-21T17:15:51Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Joshua (illness) will draw back into the lineup vs. Washington on Monday."
+  },
+  "149720": {
+    "published_at": "2026-12-21T17:06:06Z",
+    "updated_at": "2026-12-21T17:19:07Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chiarot (upper-body) is questionable to return vs. Toronto on Tuesday."
+  },
+  "149723": {
+    "published_at": "2026-12-21T17:31:33Z",
+    "updated_at": "2026-12-21T17:43:31Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Buchnevich (lower-body) will return in Florida on Monday."
+  },
+  "149725": {
+    "published_at": "2026-12-21T17:32:57Z",
+    "updated_at": "2026-12-21T17:46:24Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Malkin (undisclosed) was a full participant in practice on Monday but is still considered day-to-day."
+  },
+  "149733": {
+    "published_at": "2026-12-21T18:42:18Z",
+    "updated_at": "2026-12-21T18:55:25Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Askarov (hand) is out week-to-week."
+  },
+  "149734": {
+    "published_at": "2026-12-21T19:00:24Z",
+    "updated_at": "2026-12-21T19:09:37Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (undisclosed) is expected to play in Philadelphia on Monday."
+  },
+  "149735": {
+    "published_at": "2026-12-21T19:00:59Z",
+    "updated_at": "2026-12-21T19:10:21Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Monahan (undisclosed) is expected to play in Philadelphia on Monday."
+  },
+  "149736": {
+    "published_at": "2026-12-21T19:03:54Z",
+    "updated_at": "2026-12-21T19:11:21Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kreider (lower-body) is an option vs. Columbus on Tuesday."
+  },
+  "149739": {
+    "published_at": "2026-12-21T19:32:49Z",
+    "updated_at": "2026-12-21T19:43:21Z",
+    "status": "IR",
+    "timeline": "4-6 weeks",
+    "surgery": false,
+    "headline": "Horvat (lower-body) has been placed on IR and is expected to miss the next 4-6 weeks."
+  },
+  "149743": {
+    "published_at": "2026-12-21T21:25:34Z",
+    "updated_at": "2026-12-21T21:54:01Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Michkov (upper-body) is out vs. Columbus on Monday and considered day-to-day."
+  },
+  "149746": {
+    "published_at": "2026-12-21T21:55:06Z",
+    "updated_at": "2026-12-21T21:59:24Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vladar (lower-body) will travel with Philadelphia on their road trip after Christmas."
   }
 }
