@@ -1,108 +1,4 @@
 {
-  "149286": {
-    "published_at": "2026-12-15T12:37:59Z",
-    "updated_at": "2026-12-15T12:37:59Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Byfield (lower-body) was a full participant in Monday's practice and could return to the Kings' lineup on Tuesday."
-  },
-  "149297": {
-    "published_at": "2026-12-15T16:00:16Z",
-    "updated_at": "2026-12-15T16:37:24Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Cirelli (undisclosed) will be a game-time decision in Pittsburgh on Tuesday."
-  },
-  "149298": {
-    "published_at": "2026-12-15T16:01:05Z",
-    "updated_at": "2026-12-15T16:38:28Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "O'Reilly (lower-body) will be a game-time decision vs. Pittsburgh on Tuesday."
-  },
-  "149300": {
-    "published_at": "2026-12-15T16:10:02Z",
-    "updated_at": "2026-12-15T16:40:07Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Bratt (upper-body) will return vs. New York on Tuesday."
-  },
-  "149303": {
-    "published_at": "2026-12-15T16:23:30Z",
-    "updated_at": "2026-12-15T16:41:30Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Lindholm (undisclosed) is out week-to-week."
-  },
-  "149305": {
-    "published_at": "2026-12-15T16:28:26Z",
-    "updated_at": "2026-12-15T16:43:40Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pastrnak (lower-body) is considered day-to-day."
-  },
-  "149308": {
-    "published_at": "2026-12-15T16:36:58Z",
-    "updated_at": "2026-12-15T16:48:58Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Huberdeau (hip/lower-body) will make his season debut in Buffalo on Tuesday."
-  },
-  "149309": {
-    "published_at": "2026-12-15T16:37:24Z",
-    "updated_at": "2026-12-15T16:50:01Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Struble (undisclosed) will be a game-time decision vs. Seattle on Tuesday."
-  },
-  "149311": {
-    "published_at": "2026-12-15T16:39:00Z",
-    "updated_at": "2026-12-15T16:53:27Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Rodrigues (lower-body) will return vs. New York on Tuesday."
-  },
-  "149319": {
-    "published_at": "2026-12-15T17:11:08Z",
-    "updated_at": "2026-12-15T17:23:55Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Byfield (lower-body) is expected to return in Detroit on Tuesday."
-  },
-  "149324": {
-    "published_at": "2026-12-15T17:19:59Z",
-    "updated_at": "2026-12-15T17:28:22Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Thomas (lower-body) is out vs. Winnipeg and considered day-to-day."
-  },
-  "149325": {
-    "published_at": "2026-12-15T17:20:51Z",
-    "updated_at": "2026-12-15T17:29:00Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Glass (lower-body) is close to returning to New Jersey's lineup."
-  },
-  "149328": {
-    "published_at": "2026-12-15T17:42:16Z",
-    "updated_at": "2026-12-15T18:07:02Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Myers (lower-body) is out vs. Washington and considered day-to-day."
-  },
   "149332": {
     "published_at": "2026-12-15T17:48:41Z",
     "updated_at": "2026-12-15T18:24:42Z",
@@ -1070,5 +966,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "Vladar (lower-body) will travel with Philadelphia on their road trip after Christmas."
+  },
+  "149752": {
+    "published_at": "2026-12-22T01:38:28Z",
+    "updated_at": "2026-12-22T01:38:28Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Cooley (lower-body) will return in Vancouver on Monday."
   }
 }
