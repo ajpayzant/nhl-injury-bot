@@ -950,5 +950,37 @@
     "timeline": "",
     "surgery": false,
     "headline": "Sorokin (undisclosed) left Sunday's game vs. New York and did not return."
+  },
+  "149704": {
+    "published_at": "2026-12-21T15:07:45Z",
+    "updated_at": "2026-12-21T15:07:45Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (undisclosed) is travelling but it's unclear if he'll play vs. Philadelphia on Monday."
+  },
+  "149705": {
+    "published_at": "2026-12-21T15:08:44Z",
+    "updated_at": "2026-12-21T15:08:44Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "It is unclear whether Monahan (undisclosed) will play vs. Philadelphia on Monday after travelling with the club."
+  },
+  "149706": {
+    "published_at": "2026-12-21T15:10:52Z",
+    "updated_at": "2026-12-21T15:10:52Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kulich (lower-body) is unsure if he will be available vs. Pittsburgh on Tuesday."
+  },
+  "149708": {
+    "published_at": "2026-12-21T15:13:57Z",
+    "updated_at": "2026-12-21T15:13:57Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Poehling (upper-body) left Sunday's game vs. Edmonton and did not return."
   }
 }
