@@ -1,20 +1,4 @@
 {
-  "149371": {
-    "published_at": "2026-12-16T06:01:22Z",
-    "updated_at": "2026-12-16T06:01:22Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Vasilevskiy (illness) left Tuesday\u2019s game vs. Pittsburgh and did not return."
-  },
-  "149372": {
-    "published_at": "2026-12-16T06:03:15Z",
-    "updated_at": "2026-12-16T16:46:38Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Huberdeau (upper-body) left Tuesday\u2019s game vs. Buffalo for precautionary reasons."
-  },
   "149373": {
     "published_at": "2026-12-16T15:08:41Z",
     "updated_at": "2026-12-16T15:38:51Z",
@@ -902,6 +886,102 @@
     "timeline": "",
     "surgery": false,
     "headline": "Cooley (lower-body) will return in Vancouver on Monday."
+  },
+  "149754": {
+    "published_at": "2026-12-22T14:56:37Z",
+    "updated_at": "2026-12-22T14:56:37Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Daws (undisclosed) is not expected to join the team for their game vs. Nashville."
+  },
+  "149763": {
+    "published_at": "2026-12-22T16:08:00Z",
+    "updated_at": "2026-12-22T16:23:56Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chiarot (upper-body) is out vs. Toronto on Tuesday and considered day-to-day."
+  },
+  "149766": {
+    "published_at": "2026-12-22T16:17:05Z",
+    "updated_at": "2026-12-22T16:24:44Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Malkin (undisclosed) is out vs. Buffalo on Tuesday."
+  },
+  "149767": {
+    "published_at": "2026-12-22T16:18:05Z",
+    "updated_at": "2026-12-22T16:26:35Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Girard (lower body) is out vs. Buffalo on Tuesday and is considered day-to-day."
+  },
+  "149769": {
+    "published_at": "2026-12-22T16:26:57Z",
+    "updated_at": "2026-12-22T16:52:50Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hagel (lower-body) will remain out on Tuesday but is a possibility to return on Saturday vs. Florida."
+  },
+  "149770": {
+    "published_at": "2026-12-22T16:32:33Z",
+    "updated_at": "2026-12-22T16:53:48Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Luukkonen is out vs. Pittsburgh on Tuesday and considered day-to-day."
+  },
+  "149771": {
+    "published_at": "2026-12-22T16:33:02Z",
+    "updated_at": "2026-12-22T16:54:47Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kulich is out vs. Pittsburgh on Tuesday and is considered day-to-day."
+  },
+  "149774": {
+    "published_at": "2026-12-22T16:41:10Z",
+    "updated_at": "2026-12-22T17:00:36Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kreider (lower-body) will return vs. Columbus on Tuesday."
+  },
+  "149780": {
+    "published_at": "2026-12-22T17:17:51Z",
+    "updated_at": "2026-12-22T17:38:07Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Myers (lower-body) will return vs. Calgary on Tuesday."
+  },
+  "149784": {
+    "published_at": "2026-12-22T17:42:41Z",
+    "updated_at": "2026-12-22T18:38:37Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Poehling (lower-body) will play vs. Vegas on Tuesday."
+  },
+  "149789": {
+    "published_at": "2026-12-22T17:49:42Z",
+    "updated_at": "2026-12-22T17:57:49Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "DeMelo (lower-body) returned to practice in a full contact jersey on Tuesday."
+  },
+  "149799": {
+    "published_at": "2026-12-22T20:16:00Z",
+    "updated_at": "2026-12-22T21:41:01Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Tippett (lower-body) has been placed on IR retroactive to December 18th."
   },
   "149814": {
     "published_at": "2026-12-23T02:37:20Z",
