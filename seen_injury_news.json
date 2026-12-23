@@ -1,60 +1,4 @@
 {
-  "149382": {
-    "published_at": "2026-12-16T16:41:47Z",
-    "updated_at": "2026-12-16T17:06:53Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Chinakhov is week-to-week with a lower-body injury."
-  },
-  "149387": {
-    "published_at": "2026-12-16T18:01:22Z",
-    "updated_at": "2026-12-16T18:38:20Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Toffoli (illness) will play vs. Vegas on Wednesday."
-  },
-  "149391": {
-    "published_at": "2026-12-16T18:08:45Z",
-    "updated_at": "2026-12-16T18:53:32Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Huberdeau (upper-body) is considered day-to-day."
-  },
-  "149395": {
-    "published_at": "2026-12-16T18:25:51Z",
-    "updated_at": "2026-12-16T19:04:44Z",
-    "status": "Practicing",
-    "timeline": "",
-    "surgery": false,
-    "headline": "McCann (lower-body) was a full participant in Wednesday's practice."
-  },
-  "149396": {
-    "published_at": "2026-12-16T18:28:20Z",
-    "updated_at": "2026-12-16T19:06:00Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "O'Connor is week-to-week with an upper-body injury."
-  },
-  "149399": {
-    "published_at": "2026-12-16T18:46:30Z",
-    "updated_at": "2026-12-16T20:40:27Z",
-    "status": "Out",
-    "timeline": "6 months",
-    "surgery": true,
-    "headline": "Pickering underwent successful shoulder surgery and is expected to miss the next six months."
-  },
-  "149410": {
-    "published_at": "2026-12-16T21:10:16Z",
-    "updated_at": "2026-12-16T22:07:02Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Olofsson (undisclosed) will be a game-time decision vs. San Jose on Wednesday."
-  },
   "149412": {
     "published_at": "2026-12-17T00:05:37Z",
     "updated_at": "2026-12-17T00:05:37Z",
@@ -990,5 +934,21 @@
     "timeline": "",
     "surgery": false,
     "headline": "Stenberg will not play Tuesday due to a lower-body injury."
+  },
+  "149817": {
+    "published_at": "2026-12-23T05:17:49Z",
+    "updated_at": "2026-12-23T05:17:49Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Misa (upper-body) left Tuesday's game vs. Seattle and did not return."
+  },
+  "149818": {
+    "published_at": "2026-12-23T05:19:32Z",
+    "updated_at": "2026-12-23T05:19:32Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Evans (upper-body) left Tuesday's game vs. San Jose and did not return."
   }
 }
