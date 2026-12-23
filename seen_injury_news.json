@@ -1,12 +1,4 @@
 {
-  "149367": {
-    "published_at": "2026-12-16T01:27:43Z",
-    "updated_at": "2026-12-16T01:27:43Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Vasilevskiy left Tuesday's game with a lower-body injury and will not return."
-  },
   "149371": {
     "published_at": "2026-12-16T06:01:22Z",
     "updated_at": "2026-12-16T06:01:22Z",
@@ -910,5 +902,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "Cooley (lower-body) will return in Vancouver on Monday."
+  },
+  "149814": {
+    "published_at": "2026-12-23T02:37:20Z",
+    "updated_at": "2026-12-23T02:37:20Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Stenberg will not play Tuesday due to a lower-body injury."
   }
 }
