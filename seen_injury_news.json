@@ -1,28 +1,4 @@
 {
-  "149373": {
-    "published_at": "2026-12-16T15:08:41Z",
-    "updated_at": "2026-12-16T15:38:51Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Byram (upper-body) has a high chance to return vs. Ottawa in Germany on Friday."
-  },
-  "149378": {
-    "published_at": "2026-12-16T16:23:53Z",
-    "updated_at": "2026-12-16T16:51:30Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Vladar (lower-body) has a chance to return before Christmas."
-  },
-  "149379": {
-    "published_at": "2026-12-16T16:24:39Z",
-    "updated_at": "2026-12-16T16:52:31Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Martone (illness) will be a game-time decision vs. New York on Wednesday."
-  },
   "149382": {
     "published_at": "2026-12-16T16:41:47Z",
     "updated_at": "2026-12-16T17:06:53Z",
@@ -982,6 +958,30 @@
     "timeline": "",
     "surgery": false,
     "headline": "Tippett (lower-body) has been placed on IR retroactive to December 18th."
+  },
+  "149801": {
+    "published_at": "2026-12-22T21:28:00Z",
+    "updated_at": "2026-12-22T21:46:15Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (illness) is out vs. Montreal on Tuesday."
+  },
+  "149810": {
+    "published_at": "2026-12-23T00:40:02Z",
+    "updated_at": "2026-12-23T00:40:02Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Connor (undisclosed) will play Tuesday in Nashville."
+  },
+  "149813": {
+    "published_at": "2026-12-23T02:20:42Z",
+    "updated_at": "2026-12-23T02:20:42Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Andersson (lower-body) will not play Tuesday in Anaheim."
   },
   "149814": {
     "published_at": "2026-12-23T02:37:20Z",
