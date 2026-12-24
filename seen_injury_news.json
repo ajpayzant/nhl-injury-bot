@@ -1,20 +1,4 @@
 {
-  "149426": {
-    "published_at": "2026-12-17T02:46:19Z",
-    "updated_at": "2026-12-17T02:46:19Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Olofsson (undisclosed) will not play Wednesday vs. the Sharks."
-  },
-  "149427": {
-    "published_at": "2026-12-17T03:16:26Z",
-    "updated_at": "2026-12-17T15:16:28Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Pettersson (F) left Wednesday's game after a collision with Paul Cotter and will not return."
-  },
   "149433": {
     "published_at": "2026-12-17T15:54:54Z",
     "updated_at": "2026-12-17T16:01:39Z",
@@ -934,5 +918,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "Evans (upper-body) left Tuesday's game vs. San Jose and did not return."
+  },
+  "149819": {
+    "published_at": "2026-12-23T18:48:02Z",
+    "updated_at": "2026-12-23T18:48:02Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Robertson (lower body) left Tuesday's game and did not return."
   }
 }
