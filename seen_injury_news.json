@@ -1,28 +1,4 @@
 {
-  "149649": {
-    "published_at": "2026-12-20T16:08:05Z",
-    "updated_at": "2026-12-20T16:08:05Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Tippett (undisclosed) will be out vs. PIttsburgh on Sunday."
-  },
-  "149655": {
-    "published_at": "2026-12-20T17:12:01Z",
-    "updated_at": "2026-12-20T17:12:01Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Rantanen (hand) is out vs. Winnipeg and expected to be out for a while."
-  },
-  "149659": {
-    "published_at": "2026-12-20T17:47:11Z",
-    "updated_at": "2026-12-20T17:47:11Z",
-    "status": "IR",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Askarov (upper-body) has been placed on IR."
-  },
   "149667": {
     "published_at": "2026-12-20T21:06:53Z",
     "updated_at": "2026-12-20T21:06:53Z",
@@ -582,5 +558,93 @@
     "timeline": "",
     "surgery": false,
     "headline": "Andersson (lower-body) will remain out on Saturday."
+  },
+  "149915": {
+    "published_at": "2026-12-27T03:12:38Z",
+    "updated_at": "2026-12-27T03:12:38Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Swayman (illness) will not travel for Sunday's game in New Jersey."
+  },
+  "149942": {
+    "published_at": "2026-12-27T17:54:15Z",
+    "updated_at": "2026-12-27T17:54:15Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "van Riemsdyk (upper-body) returned to practice on Sunday."
+  },
+  "149943": {
+    "published_at": "2026-12-27T17:56:42Z",
+    "updated_at": "2026-12-27T17:56:42Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Demidov (undisclosed) has gone to New York to see a specialist and will remain out on Sunday vs. Dallas."
+  },
+  "149944": {
+    "published_at": "2026-12-27T17:57:24Z",
+    "updated_at": "2026-12-27T17:57:24Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vladar (lower-body) has been activated from IR."
+  },
+  "149948": {
+    "published_at": "2026-12-27T18:39:34Z",
+    "updated_at": "2026-12-27T18:39:34Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kane (lower-body) will return vs. Philadelphia on Sunday."
+  },
+  "149949": {
+    "published_at": "2026-12-27T18:42:33Z",
+    "updated_at": "2026-12-27T18:42:33Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Samoskevich (upper-body) returned to practice in a non-contact jersey on Sunday."
+  },
+  "149951": {
+    "published_at": "2026-12-27T18:47:03Z",
+    "updated_at": "2026-12-27T18:47:03Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bogosian (lower-body) will be out vs. Vegas on Monday."
+  },
+  "149953": {
+    "published_at": "2026-12-27T18:47:54Z",
+    "updated_at": "2026-12-27T18:47:54Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Foligno (undisclosed) will be a game-time decision vs. Vegas on Monday."
+  },
+  "149954": {
+    "published_at": "2026-12-27T19:01:55Z",
+    "updated_at": "2026-12-27T19:01:55Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Evans (upper-body) has been placed on IR and is considered week-to-week."
+  },
+  "149955": {
+    "published_at": "2026-12-27T19:04:41Z",
+    "updated_at": "2026-12-27T19:04:41Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Anderson (lower-body) missed practice on Sunday."
+  },
+  "149956": {
+    "published_at": "2026-12-27T19:06:56Z",
+    "updated_at": "2026-12-27T19:06:56Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kuemper (lower-body) returned to practice on Sunday."
   }
 }
