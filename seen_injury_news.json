@@ -470,5 +470,29 @@
     "timeline": "",
     "surgery": false,
     "headline": "Parekh (upper body) is expected to practice on Sunday and is nearing a return."
+  },
+  "149880": {
+    "published_at": "2026-12-26T18:49:42Z",
+    "updated_at": "2026-12-26T18:49:42Z",
+    "status": "Out",
+    "timeline": "at least 1 week",
+    "surgery": false,
+    "headline": "Holmberg (undisclosed) will miss at least one more week."
+  },
+  "149883": {
+    "published_at": "2026-12-26T19:16:36Z",
+    "updated_at": "2026-12-26T19:16:36Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Stenberg (lower body) will return to the lineup on Saturday."
+  },
+  "149885": {
+    "published_at": "2026-12-26T19:35:23Z",
+    "updated_at": "2026-12-26T19:35:23Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Misa (upper body) is out day-to-day."
   }
 }
