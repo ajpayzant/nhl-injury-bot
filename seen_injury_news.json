@@ -494,5 +494,93 @@
     "timeline": "",
     "surgery": false,
     "headline": "Misa (upper body) is out day-to-day."
+  },
+  "149887": {
+    "published_at": "2026-12-26T20:41:47Z",
+    "updated_at": "2026-12-26T20:41:47Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (illness) is expected to remain out of the lineup on Saturday."
+  },
+  "149888": {
+    "published_at": "2026-12-26T20:59:32Z",
+    "updated_at": "2026-12-26T21:07:04Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Michkov (lower body) is expected to return on Sunday."
+  },
+  "149889": {
+    "published_at": "2026-12-26T21:00:21Z",
+    "updated_at": "2026-12-26T21:00:21Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Tippett (lower body) is not expected to travel on the upcoming road trip."
+  },
+  "149890": {
+    "published_at": "2026-12-26T21:01:41Z",
+    "updated_at": "2026-12-26T21:02:01Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Vladar (lower body) will be an option on the upcoming road trip."
+  },
+  "149891": {
+    "published_at": "2026-12-26T21:10:21Z",
+    "updated_at": "2026-12-26T21:10:21Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Patrick Kane (lower body) is expected to return on Sunday."
+  },
+  "149892": {
+    "published_at": "2026-12-26T21:28:36Z",
+    "updated_at": "2026-12-26T21:28:36Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "O'Connor (upper body) has been upgraded to day-to-day."
+  },
+  "149893": {
+    "published_at": "2026-12-26T21:29:24Z",
+    "updated_at": "2026-12-26T21:29:24Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Manson (ankle) is nearing a return and is day-to-day."
+  },
+  "149898": {
+    "published_at": "2026-12-26T22:36:24Z",
+    "updated_at": "2026-12-26T22:36:24Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (illness) will remain out on Saturday."
+  },
+  "149899": {
+    "published_at": "2026-12-26T22:37:12Z",
+    "updated_at": "2026-12-26T22:37:12Z",
+    "status": "Out",
+    "timeline": "7-10 days",
+    "surgery": false,
+    "headline": "Voronkov (lower-body) is expected to miss 7-to-10 days."
+  },
+  "149907": {
+    "published_at": "2026-12-26T23:52:26Z",
+    "updated_at": "2026-12-26T23:52:26Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Arvidsson (undisclosed) is listed as a scratch on Saturday."
+  },
+  "149914": {
+    "published_at": "2026-12-27T02:45:31Z",
+    "updated_at": "2026-12-27T02:45:31Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Andersson (lower-body) will remain out on Saturday."
   }
 }
