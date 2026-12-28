@@ -1,108 +1,4 @@
 {
-  "149704": {
-    "published_at": "2026-12-21T15:07:45Z",
-    "updated_at": "2026-12-21T15:07:45Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Fantilli (undisclosed) is travelling but it's unclear if he'll play vs. Philadelphia on Monday."
-  },
-  "149705": {
-    "published_at": "2026-12-21T15:08:44Z",
-    "updated_at": "2026-12-21T15:08:44Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "It is unclear whether Monahan (undisclosed) will play vs. Philadelphia on Monday after travelling with the club."
-  },
-  "149706": {
-    "published_at": "2026-12-21T15:10:52Z",
-    "updated_at": "2026-12-21T15:10:52Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kulich (lower-body) is unsure if he will be available vs. Pittsburgh on Tuesday."
-  },
-  "149708": {
-    "published_at": "2026-12-21T15:13:57Z",
-    "updated_at": "2026-12-21T15:13:57Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Poehling (upper-body) left Sunday's game vs. Edmonton and did not return."
-  },
-  "149718": {
-    "published_at": "2026-12-21T16:50:47Z",
-    "updated_at": "2026-12-21T17:15:51Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Joshua (illness) will draw back into the lineup vs. Washington on Monday."
-  },
-  "149720": {
-    "published_at": "2026-12-21T17:06:06Z",
-    "updated_at": "2026-12-21T17:19:07Z",
-    "status": "Game-time decision",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Chiarot (upper-body) is questionable to return vs. Toronto on Tuesday."
-  },
-  "149723": {
-    "published_at": "2026-12-21T17:31:33Z",
-    "updated_at": "2026-12-21T17:43:31Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Buchnevich (lower-body) will return in Florida on Monday."
-  },
-  "149725": {
-    "published_at": "2026-12-21T17:32:57Z",
-    "updated_at": "2026-12-21T17:46:24Z",
-    "status": "Day-to-day",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Malkin (undisclosed) was a full participant in practice on Monday but is still considered day-to-day."
-  },
-  "149733": {
-    "published_at": "2026-12-21T18:42:18Z",
-    "updated_at": "2026-12-21T18:55:25Z",
-    "status": "Week-to-week",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Askarov (hand) is out week-to-week."
-  },
-  "149734": {
-    "published_at": "2026-12-21T19:00:24Z",
-    "updated_at": "2026-12-21T19:09:37Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Fantilli (undisclosed) is expected to play in Philadelphia on Monday."
-  },
-  "149735": {
-    "published_at": "2026-12-21T19:00:59Z",
-    "updated_at": "2026-12-21T19:10:21Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Monahan (undisclosed) is expected to play in Philadelphia on Monday."
-  },
-  "149736": {
-    "published_at": "2026-12-21T19:03:54Z",
-    "updated_at": "2026-12-21T19:11:21Z",
-    "status": "Other",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kreider (lower-body) is an option vs. Columbus on Tuesday."
-  },
-  "149739": {
-    "published_at": "2026-12-21T19:32:49Z",
-    "updated_at": "2026-12-21T19:43:21Z",
-    "status": "IR",
-    "timeline": "4-6 weeks",
-    "surgery": false,
-    "headline": "Horvat (lower-body) has been placed on IR and is expected to miss the next 4-6 weeks."
-  },
   "149743": {
     "published_at": "2026-12-21T21:25:34Z",
     "updated_at": "2026-12-21T21:54:01Z",
@@ -566,5 +462,149 @@
     "timeline": "4 weeks",
     "surgery": false,
     "headline": "Pesce (throat) is expected to miss the next 4 weeks."
+  },
+  "149973": {
+    "published_at": "2026-12-27T22:57:37Z",
+    "updated_at": "2026-12-27T22:57:37Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Sorokin (tweaked muscle) will remain out on Sunday and is considered day-to-day."
+  },
+  "149974": {
+    "published_at": "2026-12-27T23:02:35Z",
+    "updated_at": "2026-12-27T23:31:11Z",
+    "status": "Out",
+    "timeline": "4-6 weeks",
+    "surgery": false,
+    "headline": "Larkin (lower-body) will be out for the next 4-6 weeks."
+  },
+  "149975": {
+    "published_at": "2026-12-27T23:02:59Z",
+    "updated_at": "2026-12-27T23:30:59Z",
+    "status": "Out",
+    "timeline": "4-6 weeks",
+    "surgery": false,
+    "headline": "Slafkovsky (lower-body) is expected to be out for the next 4-6 weeks."
+  },
+  "149984": {
+    "published_at": "2026-12-28T04:03:01Z",
+    "updated_at": "2026-12-28T04:03:01Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Husso (lower-body) left Sunday's game vs. Colorado and did not return."
+  },
+  "150014": {
+    "published_at": "2026-12-28T17:40:14Z",
+    "updated_at": "2026-12-28T18:01:43Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kane (undisclosed) missed practice on Monday and is questionable vs. Vegas on Tuesday."
+  },
+  "150015": {
+    "published_at": "2026-12-28T17:41:05Z",
+    "updated_at": "2026-12-28T18:02:51Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Teravainen (undisclosed) is questionable vs. Vegas on Tuesday."
+  },
+  "150017": {
+    "published_at": "2026-12-28T17:43:05Z",
+    "updated_at": "2026-12-28T18:10:40Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Arvidsson (upper-body) is out vs. Buffalo on Monday."
+  },
+  "150018": {
+    "published_at": "2026-12-28T17:48:39Z",
+    "updated_at": "2026-12-28T18:14:06Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bogosian is week-to-week with a lower-body injury."
+  },
+  "150021": {
+    "published_at": "2026-12-28T18:24:19Z",
+    "updated_at": "2026-12-28T18:46:58Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Ostapchuk is week-to-week with a lower-body injury."
+  },
+  "150023": {
+    "published_at": "2026-12-28T18:26:14Z",
+    "updated_at": "2026-12-28T18:50:37Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Samoskevich (upper-body) returned to practice in a regular, full-contact jersey on Monday."
+  },
+  "150025": {
+    "published_at": "2026-12-28T18:40:33Z",
+    "updated_at": "2026-12-28T18:51:25Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Byram (upper-body) practiced in a regular jersey on Monday but will remain out vs. Vegas on Tuesday."
+  },
+  "150027": {
+    "published_at": "2026-12-28T18:42:04Z",
+    "updated_at": "2026-12-28T18:58:57Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Foligno (undisclosed) will play vs. Vegas on Monday."
+  },
+  "150028": {
+    "published_at": "2026-12-28T18:42:57Z",
+    "updated_at": "2026-12-28T19:39:32Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Andersson (lower-body) will remain out vs. Minnesota on Monday."
+  },
+  "150029": {
+    "published_at": "2026-12-28T18:43:30Z",
+    "updated_at": "2026-12-28T19:40:32Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Olofsson (undisclosed) will remain out vs. Minnesota on Monday."
+  },
+  "150030": {
+    "published_at": "2026-12-28T18:44:02Z",
+    "updated_at": "2026-12-28T19:42:30Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Haula (undisclosed) will be a game-time decision vs. Vancouver on Monday."
+  },
+  "150035": {
+    "published_at": "2026-12-28T19:53:56Z",
+    "updated_at": "2026-12-28T20:00:59Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Misa (upper-body) will remain out vs. Winnipeg on Monday."
+  },
+  "150040": {
+    "published_at": "2026-12-28T20:17:36Z",
+    "updated_at": "2026-12-28T20:19:45Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Bourque (upper-body) is expected to miss the remainder of the week."
+  },
+  "150041": {
+    "published_at": "2026-12-28T20:18:54Z",
+    "updated_at": "2026-12-28T20:21:50Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (illness) is travelling with Columbus on their road trip."
   }
 }
