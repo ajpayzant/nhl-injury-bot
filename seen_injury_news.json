@@ -1,12 +1,4 @@
 {
-  "149703": {
-    "published_at": "2026-12-21T03:40:57Z",
-    "updated_at": "2026-12-21T03:40:57Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Sorokin (undisclosed) left Sunday's game vs. New York and did not return."
-  },
   "149704": {
     "published_at": "2026-12-21T15:07:45Z",
     "updated_at": "2026-12-21T15:07:45Z",
@@ -447,6 +439,22 @@
     "surgery": false,
     "headline": "Swayman (illness) will not travel for Sunday's game in New Jersey."
   },
+  "149935": {
+    "published_at": "2026-12-27T17:16:45Z",
+    "updated_at": "2026-12-27T17:16:45Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Malkin (upper-body) returned to practice on Sunday."
+  },
+  "149938": {
+    "published_at": "2026-12-27T17:30:08Z",
+    "updated_at": "2026-12-27T17:30:08Z",
+    "status": "Week-to-week",
+    "timeline": "",
+    "surgery": true,
+    "headline": "Reinhardt is week-to-week after undergoing an appendectomy procedure."
+  },
   "149942": {
     "published_at": "2026-12-27T17:54:15Z",
     "updated_at": "2026-12-27T17:54:15Z",
@@ -526,5 +534,37 @@
     "timeline": "",
     "surgery": false,
     "headline": "Kuemper (lower-body) returned to practice on Sunday."
+  },
+  "149961": {
+    "published_at": "2026-12-27T19:42:27Z",
+    "updated_at": "2026-12-27T19:42:27Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "O'Reilly (undisclosed) did not practice on Sunday."
+  },
+  "149962": {
+    "published_at": "2026-12-27T19:42:52Z",
+    "updated_at": "2026-12-27T19:42:52Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hagel (lower-body) missed practice on Sunday."
+  },
+  "149966": {
+    "published_at": "2026-12-27T20:29:48Z",
+    "updated_at": "2026-12-27T20:29:48Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (illness) will remain out vs. Edmonton on Sunday."
+  },
+  "149970": {
+    "published_at": "2026-12-27T22:03:27Z",
+    "updated_at": "2026-12-27T22:03:27Z",
+    "status": "Out",
+    "timeline": "4 weeks",
+    "surgery": false,
+    "headline": "Pesce (throat) is expected to miss the next 4 weeks."
   }
 }
