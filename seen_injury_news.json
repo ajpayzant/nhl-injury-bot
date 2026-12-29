@@ -1,92 +1,4 @@
 {
-  "149754": {
-    "published_at": "2026-12-22T14:56:37Z",
-    "updated_at": "2026-12-22T14:56:37Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Daws (undisclosed) is not expected to join the team for their game vs. Nashville."
-  },
-  "149763": {
-    "published_at": "2026-12-22T16:08:00Z",
-    "updated_at": "2026-12-22T16:23:56Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Chiarot (upper-body) is out vs. Toronto on Tuesday and considered day-to-day."
-  },
-  "149766": {
-    "published_at": "2026-12-22T16:17:05Z",
-    "updated_at": "2026-12-22T16:24:44Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Malkin (undisclosed) is out vs. Buffalo on Tuesday."
-  },
-  "149767": {
-    "published_at": "2026-12-22T16:18:05Z",
-    "updated_at": "2026-12-22T16:26:35Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Girard (lower body) is out vs. Buffalo on Tuesday and is considered day-to-day."
-  },
-  "149769": {
-    "published_at": "2026-12-22T16:26:57Z",
-    "updated_at": "2026-12-22T16:52:50Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Hagel (lower-body) will remain out on Tuesday but is a possibility to return on Saturday vs. Florida."
-  },
-  "149770": {
-    "published_at": "2026-12-22T16:32:33Z",
-    "updated_at": "2026-12-22T16:53:48Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Luukkonen is out vs. Pittsburgh on Tuesday and considered day-to-day."
-  },
-  "149771": {
-    "published_at": "2026-12-22T16:33:02Z",
-    "updated_at": "2026-12-22T16:54:47Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kulich is out vs. Pittsburgh on Tuesday and is considered day-to-day."
-  },
-  "149774": {
-    "published_at": "2026-12-22T16:41:10Z",
-    "updated_at": "2026-12-22T17:00:36Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Kreider (lower-body) will return vs. Columbus on Tuesday."
-  },
-  "149780": {
-    "published_at": "2026-12-22T17:17:51Z",
-    "updated_at": "2026-12-22T17:38:07Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Myers (lower-body) will return vs. Calgary on Tuesday."
-  },
-  "149784": {
-    "published_at": "2026-12-22T17:42:41Z",
-    "updated_at": "2026-12-22T18:38:37Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Poehling (lower-body) will play vs. Vegas on Tuesday."
-  },
-  "149789": {
-    "published_at": "2026-12-22T17:49:42Z",
-    "updated_at": "2026-12-22T17:57:49Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "DeMelo (lower-body) returned to practice in a full contact jersey on Tuesday."
-  },
   "149799": {
     "published_at": "2026-12-22T20:16:00Z",
     "updated_at": "2026-12-22T21:41:01Z",
@@ -582,5 +494,117 @@
     "timeline": "",
     "surgery": false,
     "headline": "Fantilli (illness) is travelling with Columbus on their road trip."
+  },
+  "150047": {
+    "published_at": "2026-12-28T23:37:59Z",
+    "updated_at": "2026-12-28T23:37:59Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chychrun (upper-body) is on the ice for warmups and is expected to play vs. the Oilers."
+  },
+  "150048": {
+    "published_at": "2026-12-28T23:38:28Z",
+    "updated_at": "2026-12-28T23:38:28Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Roy (undisclosed) is on the ice for warmups and is expected to play vs. the Oilers."
+  },
+  "150049": {
+    "published_at": "2026-12-28T23:41:02Z",
+    "updated_at": "2026-12-28T23:41:02Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kulich (lower-body) is on the ice for warmups and is expected to play Monday."
+  },
+  "150050": {
+    "published_at": "2026-12-28T23:41:34Z",
+    "updated_at": "2026-12-28T23:41:34Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Zucker (upper-body) will not play on Monday."
+  },
+  "150051": {
+    "published_at": "2026-12-28T23:47:41Z",
+    "updated_at": "2026-12-28T23:47:41Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Namestnikov (undisclosed) will play on Monday."
+  },
+  "150055": {
+    "published_at": "2026-12-29T02:19:14Z",
+    "updated_at": "2026-12-29T02:19:14Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Haula (undisclosed) is on the ice for warmups and is expected to play in Vancouver."
+  },
+  "150056": {
+    "published_at": "2026-12-29T05:22:07Z",
+    "updated_at": "2026-12-29T05:22:07Z",
+    "status": "Out",
+    "timeline": "at least 1 month",
+    "surgery": false,
+    "headline": "Norris (lower-body) will be out for at least a month."
+  },
+  "150100": {
+    "published_at": "2026-12-29T17:22:43Z",
+    "updated_at": "2026-12-29T17:32:49Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Luuukkonen (undisclosed) is available vs. Florida on Wednesday."
+  },
+  "150109": {
+    "published_at": "2026-12-29T17:54:43Z",
+    "updated_at": "2026-12-29T18:20:37Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Fantilli (illness) will return in Montreal on Tuesday."
+  },
+  "150111": {
+    "published_at": "2026-12-29T17:55:48Z",
+    "updated_at": "2026-12-29T18:23:16Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Manson (ankle) will return vs. St. Louis on Tuesday."
+  },
+  "150112": {
+    "published_at": "2026-12-29T17:56:43Z",
+    "updated_at": "2026-12-29T18:24:20Z",
+    "status": "Activated",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pulock (shoulder) has been activated off IR."
+  },
+  "150114": {
+    "published_at": "2026-12-29T18:15:32Z",
+    "updated_at": "2026-12-29T18:27:48Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Samoskevich (upper-body) is a game-time decision vs. Philadelphia on Tuesday."
+  },
+  "150118": {
+    "published_at": "2026-12-29T18:39:50Z",
+    "updated_at": "2026-12-29T18:51:08Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Glass (upper-body) is expected to return in Utah on Tuesday."
+  },
+  "150122": {
+    "published_at": "2026-12-29T18:45:32Z",
+    "updated_at": "2026-12-29T18:45:32Z",
+    "status": "Out",
+    "timeline": "4-6 weeks",
+    "surgery": false,
+    "headline": "Husso (lower-body) will be out for the next 4-6 weeks."
   }
 }
