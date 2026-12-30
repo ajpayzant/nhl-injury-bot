@@ -582,5 +582,69 @@
     "timeline": "4-6 weeks",
     "surgery": false,
     "headline": "Husso (lower-body) will be out for the next 4-6 weeks."
+  },
+  "150130": {
+    "published_at": "2026-12-29T19:24:48Z",
+    "updated_at": "2026-12-29T19:32:51Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hughes (lower-body) is out vs. Utah on Tuesday."
+  },
+  "150131": {
+    "published_at": "2026-12-29T19:25:35Z",
+    "updated_at": "2026-12-29T19:40:22Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kovacevic (ankle) will draw back into the lineup in Utah on Tuesday."
+  },
+  "150133": {
+    "published_at": "2026-12-29T20:30:43Z",
+    "updated_at": "2026-12-29T20:30:43Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Arvidsson (upper-body) has been placed on IR retroactive to December 22nd."
+  },
+  "150142": {
+    "published_at": "2026-12-29T23:39:16Z",
+    "updated_at": "2026-12-29T23:39:16Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Guentzel (head) will not play Tuesday vs. the Predators."
+  },
+  "150143": {
+    "published_at": "2026-12-29T23:42:03Z",
+    "updated_at": "2026-12-29T23:42:03Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Colton (upper-body) will not play Tuesday in Tampa Bay."
+  },
+  "150151": {
+    "published_at": "2026-12-30T00:41:08Z",
+    "updated_at": "2026-12-30T00:41:08Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Parekh (upper-body) will return to the Flames lineup on Tuesday."
+  },
+  "150157": {
+    "published_at": "2026-12-30T01:38:25Z",
+    "updated_at": "2026-12-30T01:38:25Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "O'Connor (upper-body) will be back in the Colorado lineup on Tuesday."
+  },
+  "150161": {
+    "published_at": "2026-12-30T02:21:22Z",
+    "updated_at": "2026-12-30T02:21:22Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Samoskevich (upper-body) will return to the Kraken lineup on Tuesday."
   }
 }
