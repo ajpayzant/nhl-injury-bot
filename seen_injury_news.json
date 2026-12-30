@@ -1,12 +1,4 @@
 {
-  "149819": {
-    "published_at": "2026-12-23T18:48:02Z",
-    "updated_at": "2026-12-23T18:48:02Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Robertson (lower body) left Tuesday's game and did not return."
-  },
   "149864": {
     "published_at": "2026-12-26T17:38:57Z",
     "updated_at": "2026-12-26T17:38:57Z",
@@ -646,5 +638,13 @@
     "timeline": "",
     "surgery": false,
     "headline": "Samoskevich (upper-body) will return to the Kraken lineup on Tuesday."
+  },
+  "150162": {
+    "published_at": "2026-12-30T05:47:56Z",
+    "updated_at": "2026-12-30T05:47:56Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Silaev (undisclosed) left Tuesday\u2019s game vs Utah and did not return."
   }
 }
