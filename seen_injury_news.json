@@ -1,44 +1,4 @@
 {
-  "149810": {
-    "published_at": "2026-12-23T00:40:02Z",
-    "updated_at": "2026-12-23T00:40:02Z",
-    "status": "Returning",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Connor (undisclosed) will play Tuesday in Nashville."
-  },
-  "149813": {
-    "published_at": "2026-12-23T02:20:42Z",
-    "updated_at": "2026-12-23T02:20:42Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Andersson (lower-body) will not play Tuesday in Anaheim."
-  },
-  "149814": {
-    "published_at": "2026-12-23T02:37:20Z",
-    "updated_at": "2026-12-23T02:37:20Z",
-    "status": "Out",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Stenberg will not play Tuesday due to a lower-body injury."
-  },
-  "149817": {
-    "published_at": "2026-12-23T05:17:49Z",
-    "updated_at": "2026-12-23T05:17:49Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Misa (upper-body) left Tuesday's game vs. Seattle and did not return."
-  },
-  "149818": {
-    "published_at": "2026-12-23T05:19:32Z",
-    "updated_at": "2026-12-23T05:19:32Z",
-    "status": "Left game",
-    "timeline": "",
-    "surgery": false,
-    "headline": "Evans (upper-body) left Tuesday's game vs. San Jose and did not return."
-  },
   "149819": {
     "published_at": "2026-12-23T18:48:02Z",
     "updated_at": "2026-12-23T18:48:02Z",
@@ -534,6 +494,38 @@
     "timeline": "at least 1 month",
     "surgery": false,
     "headline": "Norris (lower-body) will be out for at least a month."
+  },
+  "150094": {
+    "published_at": "2026-12-29T16:48:42Z",
+    "updated_at": "2026-12-29T16:52:04Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Teravainen (undisclosed) is likely to play vs. Vegas on Tuesday."
+  },
+  "150097": {
+    "published_at": "2026-12-29T17:04:33Z",
+    "updated_at": "2026-12-29T17:27:49Z",
+    "status": "Practicing",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Eklund (maintenance) missed practice on Tuesday."
+  },
+  "150098": {
+    "published_at": "2026-12-29T17:13:06Z",
+    "updated_at": "2026-12-29T17:29:07Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Samuelsson (lower-body) will travel on Buffalo's upcoming road trip."
+  },
+  "150099": {
+    "published_at": "2026-12-29T17:14:47Z",
+    "updated_at": "2026-12-29T17:30:22Z",
+    "status": "Other",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Ostlund (undisclosed) has a chance to travel on Buffalo's upcoming road trip."
   },
   "150100": {
     "published_at": "2026-12-29T17:22:43Z",
