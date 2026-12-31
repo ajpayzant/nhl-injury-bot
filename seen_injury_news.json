@@ -646,5 +646,93 @@
     "timeline": "",
     "surgery": false,
     "headline": "Silaev (undisclosed) left Tuesday\u2019s game vs Utah and did not return."
+  },
+  "150172": {
+    "published_at": "2026-12-30T16:45:03Z",
+    "updated_at": "2026-12-30T17:00:04Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Zucker (upper body) will return in Florida on Wednesday."
+  },
+  "150174": {
+    "published_at": "2026-12-30T16:59:49Z",
+    "updated_at": "2026-12-30T17:05:32Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Quinn (undisclosed) is out vs. Florida on Wednesday and is considered day-to-day."
+  },
+  "150176": {
+    "published_at": "2026-12-30T18:50:03Z",
+    "updated_at": "2026-12-30T19:06:28Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kyrou (upper-body) will be a game-time decision on Long Island on Wednesday."
+  },
+  "150178": {
+    "published_at": "2026-12-30T19:06:06Z",
+    "updated_at": "2026-12-30T19:13:37Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Veleno (lower-body) has a chance to return vs. Dallas on Thursday."
+  },
+  "150181": {
+    "published_at": "2026-12-30T19:35:17Z",
+    "updated_at": "2026-12-30T19:47:27Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pulock (shoulder) will return vs. Washington on Wednesday."
+  },
+  "150183": {
+    "published_at": "2026-12-30T20:35:33Z",
+    "updated_at": "2026-12-30T20:40:31Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kyrou (upper-body) will return vs. New York on Wednesday."
+  },
+  "150186": {
+    "published_at": "2026-12-30T21:03:19Z",
+    "updated_at": "2026-12-30T22:20:10Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Byfield (maintenance) is a game-time decision vs. Toronto on Wednesday."
+  },
+  "150187": {
+    "published_at": "2026-12-30T22:15:24Z",
+    "updated_at": "2026-12-30T22:18:15Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Silaev (concussion) has been placed on IR."
+  },
+  "150189": {
+    "published_at": "2026-12-30T22:47:22Z",
+    "updated_at": "2026-12-30T22:48:59Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Pulock (upper-body) left Wednesday's game vs. Washington and did not return."
+  },
+  "150190": {
+    "published_at": "2026-12-30T22:47:55Z",
+    "updated_at": "2026-12-30T22:48:47Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Eklund (upper-body) left Wednesday's game vs. Washington and did not return."
+  },
+  "150191": {
+    "published_at": "2026-12-30T22:48:34Z",
+    "updated_at": "2026-12-30T22:48:34Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hutton left Wednesday's game vs. Washington with an upper-body injury."
   }
 }
