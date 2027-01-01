@@ -750,5 +750,21 @@
     "timeline": "",
     "surgery": false,
     "headline": "Askarov (hand) has progressed to a day-to-day injury status."
+  },
+  "150254": {
+    "published_at": "2027-01-01T01:56:14Z",
+    "updated_at": "2027-01-01T01:56:14Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Seguin will draw back into the Stars lineup on Thursday."
+  },
+  "150255": {
+    "published_at": "2027-01-01T01:56:42Z",
+    "updated_at": "2027-01-01T01:56:42Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hyry (lower-body) will not play on Thursday."
   }
 }
