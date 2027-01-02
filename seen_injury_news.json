@@ -886,5 +886,117 @@
     "timeline": "",
     "surgery": false,
     "headline": "Hyry (lower-body) will not play on Thursday."
+  },
+  "150270": {
+    "published_at": "2027-01-01T18:48:28Z",
+    "updated_at": "2027-01-01T18:48:28Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Celebrini (maintenance) will play Friday vs. the Flyers."
+  },
+  "150271": {
+    "published_at": "2027-01-01T18:49:10Z",
+    "updated_at": "2027-01-01T18:49:10Z",
+    "status": "Game-time decision",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Misa (upper-body) will be a game-time decision on Friday."
+  },
+  "150272": {
+    "published_at": "2027-01-01T18:49:53Z",
+    "updated_at": "2027-01-01T18:49:53Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "O'Reilly (undisclosed) will not play Friday vs. the Panthers."
+  },
+  "150273": {
+    "published_at": "2027-01-01T18:50:20Z",
+    "updated_at": "2027-01-01T18:50:20Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Colton (upper-body) will be back in the Predators lineup on Friday."
+  },
+  "150275": {
+    "published_at": "2027-01-01T18:53:24Z",
+    "updated_at": "2027-01-01T18:53:24Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Kane (foot) will be back in the Blackhawks lineup on Friday."
+  },
+  "150276": {
+    "published_at": "2027-01-01T18:57:10Z",
+    "updated_at": "2027-01-01T18:57:10Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hughes (lower-body) is expected to play Friday in Anaheim."
+  },
+  "150278": {
+    "published_at": "2027-01-01T18:58:53Z",
+    "updated_at": "2027-01-01T18:58:53Z",
+    "status": "Out",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Hagel (lower-body) practiced on Friday but will not play on Saturday."
+  },
+  "150279": {
+    "published_at": "2027-01-01T19:05:31Z",
+    "updated_at": "2027-01-01T19:05:31Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Holmberg (undisclosed) is expected to return to the Lightning lineup on Saturday."
+  },
+  "150281": {
+    "published_at": "2027-01-01T19:52:51Z",
+    "updated_at": "2027-01-01T19:52:51Z",
+    "status": "IR",
+    "timeline": "",
+    "surgery": false,
+    "headline": "The Maple Leafs have placed Nick Paul (lower-body) on IR."
+  },
+  "150286": {
+    "published_at": "2027-01-01T20:32:05Z",
+    "updated_at": "2027-01-01T20:32:05Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Misa (upper-body) is on the ice for warmups and is expected to play Friday."
+  },
+  "150296": {
+    "published_at": "2027-01-01T21:16:36Z",
+    "updated_at": "2027-01-01T21:16:36Z",
+    "status": "Day-to-day",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Mayfield is day-to-day with a lower-body injury."
+  },
+  "150298": {
+    "published_at": "2027-01-01T23:14:48Z",
+    "updated_at": "2027-01-01T23:14:48Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Konecny left Friday's game with a lower-body injury and will not return."
+  },
+  "150299": {
+    "published_at": "2027-01-01T23:15:31Z",
+    "updated_at": "2027-01-01T23:15:31Z",
+    "status": "Returning",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Chaffee (lower-body) will return to the Islanders lineup on Saturday."
+  },
+  "150300": {
+    "published_at": "2027-01-01T23:16:35Z",
+    "updated_at": "2027-01-01T23:16:35Z",
+    "status": "Left game",
+    "timeline": "",
+    "surgery": false,
+    "headline": "Frondell (undisclosed) left Friday's game but will travel to Dallas."
   }
 }
